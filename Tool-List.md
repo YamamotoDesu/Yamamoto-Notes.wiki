@@ -1,6 +1,6 @@
 * [iTerm](https://iterm2.com/)   
-  *Bring the item on the top of your screen
-  Cmd + i 
+  * Bring the item on the top of your screen  
+     Cmd + i 
 * [Oh My Zsh](https://ohmyz.sh/)
 * [Gifox](https://gifox.io/) 
 * Skitch
