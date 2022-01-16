@@ -4,5 +4,5 @@
   * [[iOS Development]]
   * [[Release Life Cycle]]
   * [[Xcode]]
-    * [[Shortcut]]
+    * [[Shortcuts]]
     * [Snippets](https://gist.github.com/YamamotoDesu)
