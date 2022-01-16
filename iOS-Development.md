@@ -36,3 +36,5 @@
 ![]()
 <img src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/StackviewComplains.png" width="50%">
 
+<img src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/ResolveStackViewComplains.png" width="100%">
+
