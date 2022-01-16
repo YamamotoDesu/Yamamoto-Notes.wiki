@@ -1,8 +1,8 @@
 
-* Shrink the Sourcecode  
+* Shrink the Sourcecode Editer
 Cmd + minus
 
-* Enlarge the Sourcecode  
+* Enlarge the Sourcecode Editer
 Cmd + Shift + plus
 
 * Show Snippets  
