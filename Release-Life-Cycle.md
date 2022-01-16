@@ -1,3 +1,3 @@
 ## Development 
 ### Setting up a git branch
-<img src="https://github.com/YamamotoDesu/ios-professional-course-by-jrasmusson/blob/main/Bankey/Gif/loginImage.gif" width="300">
+<img src="https://github.com/jrasmusson/ios-professional-course/blob/main/Bankey/6-Account-Summary-Header/images/0b.png" width="100%">
