@@ -33,5 +33,6 @@
      - Hard to do complext non-single column layouts
 
 ## How to resolve StackView Complains
-![](https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/StackviewComplains.png)
+![]()
+<img src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/StackviewComplains.png" width="50%">
 
