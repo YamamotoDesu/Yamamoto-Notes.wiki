@@ -1,4 +1,3 @@
 *  Shortcut
 
-*  [Snippets]
-(https://gist.github.com/YamamotoDesu)
+*  [Snippets](https://gist.github.com/YamamotoDesu)
