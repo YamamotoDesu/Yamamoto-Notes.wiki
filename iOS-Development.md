@@ -1,4 +1,4 @@
-* [ScrollableView vs UICollectionView vs UITableView](https://github.com/jrasmusson/ios-professional-course/tree/main/Bankey/5-Scrollable-ViewControllers)
+## [ScrollableView vs UICollectionView vs UITableView](https://github.com/jrasmusson/ios-professional-course/tree/main/Bankey/5-Scrollable-ViewControllers)
 * ScrollableView(Common)
   *  Pros
      - Makes anything scrollable
@@ -31,3 +31,5 @@
      - Perfext for single column lists
   *  Cons
      - Hard to do complext non-single column layouts
+
+## How to resolve StackView Complains
