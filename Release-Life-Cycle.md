@@ -32,7 +32,7 @@ To switch branches:
 > git checkout main
 ```
 
-To edit committed message
+To edit the committed message
 ```
 > git commit --amend
 ```
