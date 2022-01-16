@@ -24,14 +24,12 @@ To get back to the main branch we can go:
 We can always delete it by going:
 ```
 > git branch -D <branchname>
-> git branch -D opps
 ```
 
 To switch branches:
 ```
 > git checkout <branchname>
 > git checkout main
-> git checkout account-summary
 ```
 
 To commit your working:
