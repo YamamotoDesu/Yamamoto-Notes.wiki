@@ -8,3 +8,6 @@ Cmd + Shift + plus
 * Show Snippets  
 Cmd + Shift + l
 
+* Open Finder
+Cmd + o
+
