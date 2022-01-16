@@ -1,4 +1,5 @@
 * [iTerm](https://iterm2.com/)
+  * Cmd + i 
 * [Oh My Zsh](https://ohmyz.sh/)
 * [Gifox](https://gifox.io/) 
 * Skitch
