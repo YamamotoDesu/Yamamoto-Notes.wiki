@@ -1,13 +1,13 @@
 
-* Shrink Sourcecode  
+* Shrink the Sourcecode  
 Cmd + minus
 
-* Enlarge Sourcecode  
+* Enlarge the Sourcecode  
 Cmd + Shift + plus
 
 * Show Snippets  
 Cmd + Shift + l
 
-* Open Finder
+* Open a Finder
 Cmd + o
 
