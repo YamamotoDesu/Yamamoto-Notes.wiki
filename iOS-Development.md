@@ -33,9 +33,9 @@
      - Hard to do complext non-single column layouts
 
 ## How to resolve StackView Complains
-![]()
-Logs:
+Logs:  
 <img src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/StackviewComplains.png" width="50%">
-Change Priority 1000 as 999
+
+Change Priority 1000 as 999:
 <img src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/ResolveStackViewComplains.png" width="100%">
 
