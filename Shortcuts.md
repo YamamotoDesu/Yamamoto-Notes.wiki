@@ -5,6 +5,6 @@ Cmd + minus
 * Enlarge Sourcecode  
 Cmd + Shift + plus
 
-* Show Snippets 
+* Show Snippets  
 Cmd + Shift + l
 
