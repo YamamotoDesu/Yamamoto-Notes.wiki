@@ -33,3 +33,10 @@ To switch branches:
 > git checkout main
 > git checkout account-summary
 ```
+
+To commit your working:
+```
+> git add .
+> git commit -m "Sample View"
+> git push
+```
