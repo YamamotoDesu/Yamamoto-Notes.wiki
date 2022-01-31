@@ -76,7 +76,9 @@ Javaバージョンアップ対応、Grailsバージョンアップ
 
 **iOS開発(2020年12月〜2021年6月):**  
 言語:   
-Swift　UI:Storyboard  
+Swift　
+UI:
+Storyboard  
 
 担当フェーズ:  
 設計書レビュー、ソースコードレビュー、製造、リリース  
