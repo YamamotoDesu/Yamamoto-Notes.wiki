@@ -85,7 +85,7 @@ DBマイグレーション
 ### 【Web開発】
 * `言語` Java、SQL ストアドプロシージャー(SQL Server)
 * `フレームワーク` Spring、 独自フレームワーク
-*`DB` Oracle、 SQL Server
+* `DB` Oracle、 SQL Server
 
 ### 【その他ミドルウェア、サーバー等】
 * Eclipse
