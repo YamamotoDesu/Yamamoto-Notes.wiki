@@ -189,7 +189,7 @@
 <th colspan="4">Screen Sizes(Android)</th>
 </tr>
 <tr>
-<th>xlarge</th><th>large</th><th>normal</th><th>small</th>
+<th>xlarge(720dp 960dp)</th><th>large(480dp x 640dp)</th><th>normal(320dp x 470dp)</th><th>small(320dp x 426dp)</th>
 </tr>
 </thead>
 <tbody>
