@@ -71,3 +71,114 @@
 </tr>
 </tbody>
 </table>
+
+<table>
+<thead>
+<tr>
+<th colspan="6">Logical Width(iPhone)</th>
+</tr>
+<tr>
+<th>476</th><th>428</th><th>414</th><th>390</th><th>375</th><th>320</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td class="476">iPhone 7 Plus</td>
+    <td class="428">iPhone 13 Pro Max</td>
+    <td class="414">iPhone 11 Pro Max</td>
+    <td class="390">iPhone 13</td>
+    <td class="375">iPhone 13 mini</td>
+    <td class="320">iPhone SE 1st gen</td>
+</tr>
+
+<tr>
+    <td class="476">iPhone 6s Plus</td>
+    <td class="428">iPhone 12 Pro Max</td>
+    <td class="414">iPhone 11</td>
+    <td class="390">iPhone 13 Pro</td>
+    <td class="375">iPhone 12 mini</td>
+    <td class="320">iPhone 5C</td>
+</tr>
+
+<tr>
+    <td class="476">iPhone 6 Plus</td>
+    <td class="428"></td>
+    <td class="414">iPhone XR</td>
+    <td class="390">iPhone 12</td>
+    <td class="375">iPhone SE 2nd gen</td>
+    <td class="320">iPhone 5S</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414">iPhone XS Max</td>
+    <td class="390">iPhone 12 Pro</td>
+    <td class="375">iPhone 11 Pro</td>
+    <td class="320">iPhone 5</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414">iPhone 8 Plus</td>
+    <td class="390"></td>
+    <td class="375">iPhone XS</td>
+    <td class="320">iPhone 4S</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414"></td>
+    <td class="390"></td>
+    <td class="375">iPhone X</td>
+    <td class="320">iPhone 4</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414"></td>
+    <td class="390"></td>
+    <td class="375">iPhone 8</td>
+    <td class="320">iPhone 3GS</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414"></td>
+    <td class="390"></td>
+    <td class="375">iPhone 8</td>
+    <td class="320">iPhone 3G</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414"></td>
+    <td class="390"></td>
+    <td class="375">iPhone 7</td>
+    <td class="320">iPhone 1st gen</td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414"></td>
+    <td class="390"></td>
+    <td class="375">iPhone 6s</td>
+    <td class="320"></td>
+</tr>
+
+<tr>
+    <td class="476"></td>
+    <td class="428"></td>
+    <td class="414"></td>
+    <td class="390"></td>
+    <td class="375">iPhone 6</td>
+    <td class="320"></td>
+</tr>
+</tbody>
+</table>
