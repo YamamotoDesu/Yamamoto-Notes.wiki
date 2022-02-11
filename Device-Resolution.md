@@ -85,3 +85,66 @@ iPhone 12 ProMax| iPhone 11      |iPhone 6s Plus|iPhone 12 Pro|iPhone 13 mini|  
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">736</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>iPhone 8 Plus</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">667</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>iPhone SE 2nd gen</td>
+ 　　　　　　　　　　　　　　　　　　　　 <td>iPhone 8</td>
+ 　　　　　　　　　　　　　　　　　　　　 <td>iPhone 7</td>
+　　　　　　　　　　　　　　　　　　　　  <td>iPhone 6s</td>
+　　　　　　　　　　　　　　　　　　　　　　　 <td>iPhone 6</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">568</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>iPhone SE 1st gen</td>
+ 　　　　　　　　　　　　　　　　　　　　 <td>iPhone 5C</td>
+ 　　　　　　　　　　　　　　　　　　　　 <td>iPhone 5S</td>
+　　　　　　　　　　　　　　　　　　　　  <td>iPhone 5</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">480</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>iPhone 4S</td>
+ 　　　　　　　　　　　　　　　　　　　　 <td>iPhone 4</td>
+ 　　　　　　　　　　　　　　　　　　　　 <td>iPhone 3GS</td>
+　　　　　　　　　　　　　　　　　　　　  <td>iPhone 1st gen</td>
+        </tr>
+    </tbody>
+</table>
+
