@@ -4,7 +4,7 @@
 <table>
 <thead>
 <tr>
-<th colspan="9">Logical Height</th>
+<th colspan="9">Logical Height(iPhone)</th>
 </tr>
 <tr>
 <th>926</th><th>896</th><th>847</th><th>844</th><th>812</th><th>736</th><th>667</th><th>568</th><th>480</th>
