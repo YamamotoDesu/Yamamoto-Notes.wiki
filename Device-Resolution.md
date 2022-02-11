@@ -182,3 +182,22 @@
 </tr>
 </tbody>
 </table>
+
+<table>
+<thead>
+<tr>
+<th colspan="4">Logical Height(Android)</th>
+</tr>
+<tr>
+<th>xlarge</th><th>large</th><th>normal</th><th>small</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td class="xlarge"></td>
+    <td class="large"></td>
+    <td class="normal"></td>
+    <td class="small"></td>
+</tr>
+</tbody>
+</table>
