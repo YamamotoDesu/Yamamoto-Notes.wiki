@@ -1,5 +1,4 @@
 # [iPhone Device Resolution](https://www.ios-resolution.com/)
-## 
 
 <table>
 <thead>
@@ -183,6 +182,7 @@
 </tbody>
 </table>
 
+# [Android Device Resolution](https://tekeye.uk/archive/android/example-list-of-android-device-screens)
 <table>
 <thead>
 <tr>
@@ -203,7 +203,7 @@
 <tr>
 <th>240(Width) 320(Height)</th><th>240(Width) 400(Height)</th><th>320(Width) 480(Height)</th><th>320(Width) 640(Height)</th>
 <th>480(Width) 640(Height)</th><th>480(Width) 800(Height)</th><th>480(Width) 854(Height)</th><th>600(Width) 800(Height)</th>
-<th>480(Width) 1024(Height)</th><th>540(Width) 960(Height)</th><th>640(Width) 1024(Height)</th><th>600(Width) 1024(Height)</th>
+<th>480(Width) 1024(Height)</th><th>540(Width) 960(Height)</th><th>640(Width) 960(Height)</th><th>600(Width) 1024(Height)</th>
 <th>768(Width) 1024(Height)</th><th>720(Width) 1280(Height)</th><th>768(Width) 1280(Height)</th><th>800(Width) 1280(Height)</th>
 </tr>
 </thead>
