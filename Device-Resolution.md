@@ -186,7 +186,7 @@
 <table>
 <thead>
 <tr>
-<th colspan="4">Logical Height(Android)</th>
+<th colspan="4">Screen Sizes(Android)</th>
 </tr>
 <tr>
 <th>xlarge</th><th>large</th><th>normal</th><th>small</th>
