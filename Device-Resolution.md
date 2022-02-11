@@ -193,3 +193,39 @@
 </tr>
 </thead>
 </table>
+
+
+<table>
+<thead>
+<tr>
+<th colspan="17">Resolutions(Android)</th>
+</tr>
+<tr>
+<th>240(Width) 320(Height)</th><th>240(Width) 400(Height)</th><th>320(Width) 480(Height)</th><th>320(Width) 640(Height)</th>
+<th>480(Width) 640(Height)</th><th>480(Width) 800(Height)</th><th>480(Width) 854(Height)</th><th>600(Width) 800(Height)</th>
+<th>480(Width) 1024(Height)</th><th>540(Width) 960(Height)</th><th>600(Width) 1024(Height)</th><th>768(Width) 1024(Height)</th>
+<th>720(Width) 1280(Height)</th><th>768(Width) 1280(Height)</th><th>720(Width) 1280(Height)</th><th>768(Width) 1280(Height)</th>
+<th>800(Width) 1280(Height)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td class="QVGA">ZTE Tureis</td>
+    <td class="WQVGA">Samsung Galaxy Apollo</td>
+    <td class="HVGA">HTC ChaCha</td>
+    <td class="nHD">Dell Aero</td>
+    <td class="VGA">Motorola Pro+ MB632</td>
+    <td class="WVGA800">Google Nexus One</td>
+    <td class="WVGA854">Sony Xperia Ray</td>
+    <td class="SVGA">Elonex eTouch 702ET</td>
+    <td class="UWVGA">Acer Iconia Smart S300</td>
+    <td class="qHD">Motorola Atrix</td>
+    <td class="DVGA">Sharp IS03</td>
+    <td class="WSVGA">Amazon Kindle Fire</td>
+    <td class="XGA">Archos 80 G9</td>
+    <td class="WXGA720, HD, 720p">Galaxy Nexus (GT-i9250)</td>
+    <td class="WXGA">Ramos W15</td>
+    <td class="WXGA800">Samsung Galaxy Note (GT-N7000)</td>
+</tr>
+</tbody>
+</table>
