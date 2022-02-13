@@ -1,4 +1,4 @@
-
+## Xcode
 * Shrink the Sourcecode Editer
 Cmd + minus
 
@@ -19,3 +19,7 @@ Cmd + delete
 
 * Run Unit Test  
 Cmd + U  
+
+## Simulator
+* Change Dark/ Light Mode  
+shift + Cmd + A  
