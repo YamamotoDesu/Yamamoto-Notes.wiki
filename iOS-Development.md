@@ -1,6 +1,6 @@
 ## [iOS Architects Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/iOS-Architects-Topic)
 
-## [ViewController Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/ViewController-Topic
+## [ViewController Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/ViewController-Topic)
 
 ## Programmatically View  
 If you just add UIView() to tableFooterView, it means no footerview.
