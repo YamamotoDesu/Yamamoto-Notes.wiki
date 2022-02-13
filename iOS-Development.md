@@ -6,4 +6,4 @@
 
 ## [NSAttributedStrings Topic](https://github.com/jrasmusson/swift-arcade/tree/master/Foundation/NSAttributedStrings)
 
-## [Unit Test Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/How-to-add-Unit-Test-to-your-project)
+## [Unit Test Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Unit-Test-Topic)
