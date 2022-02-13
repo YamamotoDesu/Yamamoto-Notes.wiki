@@ -1,7 +1,6 @@
 ## [iOS Architects Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/iOS-Architects-Topic)
 
-## ViewController Topic
-### [1. ScrollableView vs UICollectionView vs UITableView](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/ScrollableView-vs-UICollectionView-vs-UITableView)
+## [ViewController Topic](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/ViewController-Topic
 
 ## Programmatically View  
 If you just add UIView() to tableFooterView, it means no footerview.
