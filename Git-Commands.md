@@ -53,3 +53,8 @@ To double check your commits
 ```
 > git status
 ```
+
+To Check commits by one line
+```
+> git log --pretty=oneline --no-merges
+```
