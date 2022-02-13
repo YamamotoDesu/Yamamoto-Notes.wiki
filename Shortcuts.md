@@ -14,7 +14,7 @@ Cmd + o
 * Go to the Definition   
 ^ + Cmd + click  
 
-* Delete file  
+* Delete a file  
 Cmd + delete  
 
 * Run Unit Test  
