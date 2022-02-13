@@ -9,3 +9,27 @@
 
 ![Ut4](https://user-images.githubusercontent.com/47273077/153739421-5054a448-3587-4f16-ac2d-ae6a47bfa9d5.jpeg)
 
+## UT Snippets
+```swift
+import Foundation
+import XCTest
+
+@testable import Bankey
+
+class Test: XCTestCase {
+    var vc: ViewController
+    
+    override func setUp() {
+        super.setUp()
+        vc = ViewController()
+        vc.loadViewIfNeeded()
+    }
+    
+    func testShouldBeVisible() throws {
+        let isViewLoaded = vc.isViewLoaded
+        XCTAssertTrue(isViewLoaded)
+    }
+}
+
+```
+
