@@ -43,3 +43,8 @@ To commit your working:
 > git commit -m "Sample View"
 > git push
 ```
+
+To save your work incrementally
+```
+> git add -p
+```
