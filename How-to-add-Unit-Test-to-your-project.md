@@ -9,7 +9,41 @@
 
 ![Ut4](https://user-images.githubusercontent.com/47273077/153739421-5054a448-3587-4f16-ac2d-ae6a47bfa9d5.jpeg)
 
-## UT Snippets
+## 3. Example of UT
+```swift
+import Foundation
+import XCTest
+
+@testable import Bankey
+
+class Test: XCTestCase {
+    var formatter: CurrencyFormatter!
+    
+    override func setUp() {
+        super.setUp()
+        formatter = CurrencyFormatter()
+
+    }
+    
+    func testShouldBeVisible() throws {
+        let result = formatter.breakIntoDollarsAndCents(929466.23)
+        XCTAssertEqual(result.0, "929,466")
+        XCTAssertEqual(result.1, "23")
+    }
+    
+    func testDollarsFormatted() throws {
+        let result = formatter.dollarsFormatted(929466.23)
+        XCTAssertEqual(result, "$929,466.23")
+    }
+    
+    func testZeroDollersFormatted() throws {
+        let result = formatter.dollarsFormatted(0)
+        XCTAssertEqual(result, "$0.00")
+    }
+}
+```
+
+* UT Snippets
 ```swift
 import Foundation
 import XCTest
