@@ -48,3 +48,8 @@ To save your work incrementally
 ```
 > git add -p
 ```
+
+To double check your commits
+```
+> git status
+```
