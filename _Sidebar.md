@@ -3,7 +3,7 @@
   * [[Check List]]
   * [[iOS Development]]
     * [[ScrollableView vs UICollectionView vs UITableView]]
-  * [[Git Command]]
+  * [[Git Commands]]
   * [[Trouble Shooting]]
   * [[Xcode]]
     * [[Shortcuts]]
