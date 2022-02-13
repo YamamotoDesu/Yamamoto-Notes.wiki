@@ -11,5 +11,11 @@ Cmd + Shift + l
 * Open a Finder
 Cmd + o
 
-* Go to the Definition 
-^ + Cmd + click
+* Go to the Definition   
+^ + Cmd + click  
+
+* Delete file  
+Cmd + delete  
+
+* Run Unit Test  
+Cmd + U  
