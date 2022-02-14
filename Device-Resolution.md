@@ -19,7 +19,6 @@
     <td class="736">iPhone 8 Plus</td>
     <td class="667">iPhone SE 2ndgen</td>
     <td class="568">iPhone SE 1stgen</td>
-    <td class="480">iPhone 4S</td>
 </tr>
 <tr>
     <td class="926">iPhone 12 ProMax</td>
@@ -30,7 +29,6 @@
     <td class="736"></td>
     <td class="667">iPhone 8</td>
     <td class="568">iPhone 5C</td>
-    <td class="480">iPhone 4</td>
 </tr>
 
 <tr>
@@ -42,7 +40,6 @@
     <td class="736"></td>
     <td class="667">iPhone 7</td>
     <td class="568">iPhone 5S</td>
-    <td class="480"></td>
 </tr>
 
 <tr>
@@ -54,7 +51,6 @@
     <td class="736"></td>
     <td class="667">iPhone 6s</td>
     <td class="568">iPhone 5</td>
-    <td class="480">iPhone 3G</td>
 </tr>
 </tbody>
 </table>
