@@ -6,7 +6,7 @@
 <th colspan="9">Logical Height(iPhone)</th>
 </tr>
 <tr>
-<th>926</th><th>896</th><th>847</th><th>844</th><th>812</th><th>736</th><th>667</th><th>568</th><th>480</th>
+<th>926</th><th>896</th><th>847</th><th>844</th><th>812</th><th>736</th><th>667</th><th>568</th>
 </tr>
 </thead>
 <tbody>
@@ -55,18 +55,6 @@
     <td class="667">iPhone 6s</td>
     <td class="568">iPhone 5</td>
     <td class="480">iPhone 3G</td>
-</tr>
-
-<tr>
-    <td class="926"></td>
-    <td class="896"></td>
-    <td class="847"></td>
-    <td class="844"></td>
-    <td class="812">iPhone X</td>
-    <td class="736"></td>
-    <td class="667">iPhone 6</td>
-    <td class="568"></td>
-    <td class="480">iPhone 1st gen</td>
 </tr>
 </tbody>
 </table>
@@ -123,7 +111,7 @@
     <td class="414">iPhone 8 Plus</td>
     <td class="390"></td>
     <td class="375">iPhone XS</td>
-    <td class="320">iPhone 4S</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
@@ -132,7 +120,7 @@
     <td class="414"></td>
     <td class="390"></td>
     <td class="375">iPhone X</td>
-    <td class="320">iPhone 4</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
@@ -141,7 +129,7 @@
     <td class="414"></td>
     <td class="390"></td>
     <td class="375">iPhone 8</td>
-    <td class="320">iPhone 3GS</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
@@ -150,7 +138,7 @@
     <td class="414"></td>
     <td class="390"></td>
     <td class="375">iPhone 8</td>
-    <td class="320">iPhone 3G</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
