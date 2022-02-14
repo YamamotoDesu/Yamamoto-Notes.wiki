@@ -28,7 +28,7 @@
     <td class="812">iPhone 13mini</td>
     <td class="736"></td>
     <td class="667">iPhone 8</td>
-    <td class="568">iPhone 5C</td>
+    <td class="568"></td>
 </tr>
 
 <tr>
@@ -39,7 +39,7 @@
     <td class="812">iPhone 11Pro</td>
     <td class="736"></td>
     <td class="667">iPhone 7</td>
-    <td class="568">iPhone 5S</td>
+    <td class="568"></td>
 </tr>
 
 <tr>
@@ -50,7 +50,18 @@
     <td class="812">iPhone Xs</td>
     <td class="736"></td>
     <td class="667">iPhone 6s</td>
-    <td class="568">iPhone 5</td>
+    <td class="568"></td>
+</tr>
+
+<tr>
+    <td class="926"></td>
+    <td class="896"></td>
+    <td class="847"></td>
+    <td class="844"></td>
+    <td class="812">iPhone X</td>
+    <td class="736"></td>
+    <td class="667">iPhone 6</td>
+    <td class="568"></td>
 </tr>
 </tbody>
 </table>
@@ -80,7 +91,7 @@
     <td class="414">iPhone 11</td>
     <td class="390">iPhone 13 Pro</td>
     <td class="375">iPhone 12 mini</td>
-    <td class="320">iPhone 5C</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
@@ -89,7 +100,7 @@
     <td class="414">iPhone XR</td>
     <td class="390">iPhone 12</td>
     <td class="375">iPhone SE 2nd gen</td>
-    <td class="320">iPhone 5S</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
@@ -98,7 +109,7 @@
     <td class="414">iPhone XS Max</td>
     <td class="390">iPhone 12 Pro</td>
     <td class="375">iPhone 11 Pro</td>
-    <td class="320">iPhone 5</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
