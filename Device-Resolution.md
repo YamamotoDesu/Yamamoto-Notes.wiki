@@ -42,7 +42,7 @@
     <td class="736"></td>
     <td class="667">iPhone 7</td>
     <td class="568">iPhone 5S</td>
-    <td class="480">iPhone 3GS</td>
+    <td class="480"></td>
 </tr>
 
 <tr>
