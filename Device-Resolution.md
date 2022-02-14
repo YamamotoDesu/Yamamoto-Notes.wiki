@@ -154,7 +154,7 @@
     <td class="414"></td>
     <td class="390"></td>
     <td class="375">iPhone 7</td>
-    <td class="320">iPhone 1st gen</td>
+    <td class="320"></td>
 </tr>
 
 <tr>
