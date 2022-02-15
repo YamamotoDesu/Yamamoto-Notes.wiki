@@ -1,6 +1,6 @@
 ## UIKit Animations
 ### 
-```
+```swift
     //animation
     var leadingEdgeOnScreen: CGFloat = 150
     var leadingEdgeOffScreen: CGFloat = -1000
