@@ -8,4 +8,4 @@
 
 ## [Unit Test Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Unit-Test-Topic)
 
-## [UIKit Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/UIKit-Topic)
+## [Extention Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Extention-Topics)
