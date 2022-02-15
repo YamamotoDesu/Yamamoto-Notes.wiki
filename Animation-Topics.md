@@ -1,6 +1,6 @@
 ## UIKit Animations
 ### animation1
-<img width="auto" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
+<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
 
 ```swift
     //animation
