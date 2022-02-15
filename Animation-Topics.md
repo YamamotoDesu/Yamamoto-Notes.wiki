@@ -1,5 +1,6 @@
 ## UIKit Animations
-### 
+### animation1
+https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif
 ```swift
     //animation
     var leadingEdgeOnScreen: CGFloat = 150
