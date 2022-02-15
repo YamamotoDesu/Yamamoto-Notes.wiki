@@ -1,6 +1,7 @@
 ## UIKit Animations
 ### animation1
-<img width="678" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
+<img width="auto" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
+
 ```swift
     //animation
     var leadingEdgeOnScreen: CGFloat = 150
