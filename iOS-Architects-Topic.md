@@ -3,3 +3,5 @@
 ### [2. How to avoid MassiveViewController](https://betterprogramming.pub/how-to-organise-your-project-1e0c98825f77)
 
 ### [3. NotificationCenter Pattern](https://github.com/jrasmusson/ios-professional-course/blob/main/Bankey/9-NotificationCenter/README.md)
+
+### [4. An iOS Developer’s Handbook for Code Reviewing](https://betterprogramming.pub/swift-the-art-of-code-reviewing-e4785da7e0c6)
