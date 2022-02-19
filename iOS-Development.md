@@ -1,4 +1,4 @@
-## [Swift Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Swift-Topics)
+## [iOS Interview Questions Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/iOS-Interview-Questions-Topics)
 
 ## [iOS Architects Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/iOS-Architects-Topic)
 
