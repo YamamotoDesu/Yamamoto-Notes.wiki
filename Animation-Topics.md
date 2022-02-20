@@ -1,6 +1,7 @@
 ## UIKit Animations
-### Centering animation
-<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
+### Centering animation  
+
+<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">  
 
 ```swift  
     let applicationLabel = UILabel()
@@ -31,8 +32,9 @@
     }
 ```
 
-## Centering delay animation
-<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
+## Centering delay animation  
+<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">  
+
 ```swift
         let animator2 = UIViewPropertyAnimator(duration: 2.0, curve: .easeOut, animations: {
             self.animationViewCenteringAnchor?.constant = self.centeringEdgeOnScreen
