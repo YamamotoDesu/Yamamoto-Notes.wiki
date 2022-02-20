@@ -1,5 +1,5 @@
 ## UIKit Animations
-### animation1
+### Centering animation
 <img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
 
 ```swift
@@ -29,6 +29,18 @@
         })
         animator1.startAnimation()
     }
+```
+
+## Centering delay animation
+<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
+```swift
+        let animator2 = UIViewPropertyAnimator(duration: 2.0, curve: .easeOut, animations: {
+            self.animationViewCenteringAnchor?.constant = self.centeringEdgeOnScreen
+            self.view.layoutIfNeeded()
+
+        })
+        animator2.startAnimation(afterDelay: 1)
+
 ```
 
 
