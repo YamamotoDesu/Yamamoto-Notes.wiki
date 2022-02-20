@@ -12,7 +12,7 @@
 
 ## [Unit Test Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Unit-Test-Topic)
 
-## [Extention Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Extention-Topics)
+## [Extension Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Extention-Topics)
 
 ## [Animation Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Animation-Topics)　　
 
