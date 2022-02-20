@@ -3,11 +3,13 @@
 <img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
 
 ```swift
+    let applicationLabel = UILabel()
+
     //animation
-    var leadingEdgeOnScreen: CGFloat = 150
-    var leadingEdgeOffScreen: CGFloat = -1000
+    var centeringEdgeOnScreen: CGFloat = 0
+    var centeringEdgeOffScreen: CGFloat = -1000
     
-    var titleLeadingAnchor: NSLayoutConstraint?
+    var titleCenteringAnchor: NSLayoutConstraint?
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
@@ -16,8 +18,8 @@
 
     private func layout() {
         view.addSubview(applicationLabel)
-        titleLeadingAnchor = applicationLabel.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: leadingEdgeOffScreen)
-        titleLeadingAnchor?.isActive = true
+        titleCenteringAnchor = applicationLabel.centerXAnchor.constraint(equalTo: view.centerXAnchor, constant: centeringEdgeOffScreen)
+        titleCenteringAnchor?.isActive = true
     }
 
     private func animate() {
