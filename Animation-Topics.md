@@ -33,7 +33,7 @@
 ```
 
 ## Centering delay animation  
-<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">  
+<img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/delayAnimation.gif">  
 
 ```swift
         let animator2 = UIViewPropertyAnimator(duration: 2.0, curve: .easeOut, animations: {
