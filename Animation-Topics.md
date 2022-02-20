@@ -2,7 +2,7 @@
 ### Centering animation
 <img width="200" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/animation1.gif">
 
-```swift
+```swift  
     let applicationLabel = UILabel()
 
     //animation
