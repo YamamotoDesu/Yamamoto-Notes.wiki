@@ -20,6 +20,9 @@ Cmd + delete
 * Run Unit Test  
 Cmd + U  
 
+##  Multi-Cursor Edit  
+shift + control + left mouse click
+
 ## Simulator
 * Change Dark/ Light Mode  
 shift + Cmd + A  
