@@ -20,7 +20,7 @@ Cmd + delete
 * Run Unit Test  
 Cmd + U  
 
-##  Multi-Cursor Edit  
+* Multi-Cursor Edit  
 shift + control + left mouse click
 
 ## Simulator
