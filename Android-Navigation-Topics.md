@@ -145,18 +145,24 @@ MainActivity
 
 
 # 5. Add the parameters to the action  
-## Add safe-args dependency to project Gradle file
+## Add safe-args dependency to project Gradle file  
+Project build.gradle
+```gradle  
+dependencies {
+   …
+
+    classpath "android.arch.navigation:navigation-safe-args-gradle-plugin:$version_navigation"
+}
+```
+
+App build.gradle
 ```gradle 
 
 apply plugin: 'kotlin-kapt'
 
 apply plugin: 'androidx.navigation.safeargs'
 
-dependencies {
-   …
 
-    implementation "android.arch.navigation:navigation-safe-args-gradle-plugin:$version_navigation"
-}
 ```
 
 ## Set Actions 
@@ -169,4 +175,6 @@ view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGam
 
 ```
 
+## Add Arguments using the navigation editor
+<img width="927" src="https://user-images.githubusercontent.com/47273077/155903752-3cd6857e-051c-4d22-9fd1-12995c158c54.png">
 
