@@ -101,6 +101,7 @@ binding.playButton.setOnClickListener(
 # 3. Link the NavController to the ActionBar with NavigationUI.setupWithNavController.
 
 <img width="345" src="https://user-images.githubusercontent.com/47273077/155884388-c96eb1d2-5b08-4fa2-b664-6bf2c1ae37d4.png">
+
 MainActivity  
 ```kotlin
     override fun onCreate(savedInstanceState: Bundle?) {
