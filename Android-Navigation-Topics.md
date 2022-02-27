@@ -57,11 +57,30 @@ activity_main layout
 ## Connecting the two Fragments with an Action 
 <img width="962" src="https://user-images.githubusercontent.com/47273077/155870877-3d0878c0-9f3c-4a45-b389-a841ea18f37a.png">
 
+* ## Pattern 1
 <img width="1034" src="https://user-images.githubusercontent.com/47273077/155872199-eeed099b-dafa-4169-94fb-8fd48a32ddfb.png">
 
-## 6. Navigating when the Play Button is Hit
+* ## Pattern 2
+<img width="938" src="https://user-images.githubusercontent.com/47273077/155872895-a88a8afe-2e5d-41fd-ae71-7fab65556a36.png">
+
+## 6. Navigating when the Button is Hit
+
+* ## Pattern 1
 ```kotlin
 binding.playButton.setOnClickListener(
         Navigation.createNavigateOnClickListener(R.id.action_titleFragment_to_gameFragment))
 
+```
+
+
+* ## Pattern 2
+```kotlin
+                } else {
+                        // We've won!  Navigate to the gameWonFragment.
+                        view.findNavController().navigate(R.id.action_gameFragment_to_gameOverFragment)
+                    }
+                } else {
+                    // Game over! A wrong answer sends us to the gameOverFragment.
+                    view.findNavController().navigate(R.id.action_gameFragment_to_gameOverFragment)
+                }
 ```
