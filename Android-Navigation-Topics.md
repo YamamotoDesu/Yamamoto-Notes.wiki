@@ -87,9 +87,9 @@ binding.playButton.setOnClickListener(
 
 ------
 
-# 2.  Set the pop behavior to popTo gameFragment inclusive
+# 2.  Set the pop behavior to popTo Fragment inclusive
 
-## Without setting the pop behavior 🙅‍♂️
+## Without setting the pop behavior inclusive🙅‍♂️
 <img width="492" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/WithoutPopUpTo.gif">
 
 
