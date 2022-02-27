@@ -15,5 +15,5 @@
 * Alfred
 * Mockoon
 * [SF Symbols](https://developer.apple.com/sf-symbols/)
-* [Screen Ponter](https://apps.apple.com/jp/app/screenpointer/id1368204906?mt=12)
+* [Screen Pointer](https://apps.apple.com/jp/app/screenpointer/id1368204906?mt=12)
 * [Good notes](https://apps.apple.com/jp/app/goodnotes-5/id1444383602)
