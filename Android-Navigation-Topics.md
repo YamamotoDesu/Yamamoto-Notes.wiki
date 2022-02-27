@@ -54,3 +54,6 @@ activity_main layout
 * Within the navigation editor, click the add button. 
 <img width="807" alt="スクリーンショット_2022_02_27_15_04" src="https://user-images.githubusercontent.com/47273077/155870414-afb0b6c7-0cfc-4522-8f69-0285be3dbc8b.png">
 
+## Connecting the two Fragments with an Action 
+<img width="962" src="https://user-images.githubusercontent.com/47273077/155870877-3d0878c0-9f3c-4a45-b389-a841ea18f37a.png">
+
