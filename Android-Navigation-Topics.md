@@ -48,3 +48,8 @@ activity_main layout
 
 </layout>
 ```
+
+## 4. Adding the Title and Game Fragments to the Navigation Graph 
+* Within the navigation editor, click the add button. 
+<img width="807" alt="スクリーンショット_2022_02_27_15_04" src="https://user-images.githubusercontent.com/47273077/155870414-afb0b6c7-0cfc-4522-8f69-0285be3dbc8b.png">
+
