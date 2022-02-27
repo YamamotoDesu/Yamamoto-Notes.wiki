@@ -162,7 +162,7 @@ dependencies {
 ## Set Actions 
 <img width="701" src="https://user-images.githubusercontent.com/47273077/155903602-f227df6c-a4fa-42f4-90c5-77915dd83a6d.png">
 
-```kotolin  
+```kotlin  
 view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGameWonFragment())
 
 view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGameOverFragment())
