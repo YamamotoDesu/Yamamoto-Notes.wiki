@@ -63,7 +63,7 @@ activity_main layout
 * ## Pattern 2
 <img width="938" src="https://user-images.githubusercontent.com/47273077/155872895-a88a8afe-2e5d-41fd-ae71-7fab65556a36.png">
 
-## 6. Navigating when the Button is Hit
+## Navigating when the Button is Hit
 
 * ## Pattern 1
 ```kotlin
@@ -84,3 +84,12 @@ binding.playButton.setOnClickListener(
                     view.findNavController().navigate(R.id.action_gameFragment_to_gameOverFragment)
                 }
 ```
+
+------
+
+2.  Set the pop behavior to popTo gameFragment inclusive
+
+## 🙅‍♂️ Without setting the pop behavior 
+<img width="492" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/WithoutPopUpTo.gif">
+
+
