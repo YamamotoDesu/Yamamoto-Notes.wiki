@@ -1,0 +1,1 @@
+## [1. Shortcuts](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-Shortcuts)
