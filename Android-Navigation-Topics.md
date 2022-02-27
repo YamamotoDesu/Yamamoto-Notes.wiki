@@ -140,3 +140,5 @@ MainActivity
                 || super.onOptionsItemSelected(item)
     }
 ```
+
+<img width="492" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/menu.gif">
