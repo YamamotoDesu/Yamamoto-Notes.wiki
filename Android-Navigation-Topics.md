@@ -142,3 +142,31 @@ MainActivity
 ```
 
 <img width="492" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/menu.gif">
+
+
+# 5. Add the parameters to the action  
+## Add safe-args dependency to project Gradle file
+```gradle 
+
+apply plugin: 'kotlin-kapt'
+
+apply plugin: 'androidx.navigation.safeargs'
+
+dependencies {
+   …
+
+    implementation "android.arch.navigation:navigation-safe-args-gradle-plugin:$version_navigation"
+}
+```
+
+## Set Actions 
+<img width="701" src="https://user-images.githubusercontent.com/47273077/155903602-f227df6c-a4fa-42f4-90c5-77915dd83a6d.png">
+
+```kotolin  
+view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGameWonFragment())
+
+view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGameOverFragment())
+
+```
+
+
