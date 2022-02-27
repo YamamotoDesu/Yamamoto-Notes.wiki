@@ -93,6 +93,6 @@ binding.playButton.setOnClickListener(
 <img width="492" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/WithoutPopUpTo.gif">
 
 
-## set the pop behavior to popTo gameFragment inclusive
+## Set the pop behavior to popTo gameFragment inclusive
 <img width="1025" src="https://user-images.githubusercontent.com/47273077/155879342-c2b70ebc-5c28-4da5-8b2f-501fef84b18a.png">
 
