@@ -1,8 +1,8 @@
 ## Xcode
-* Shrink the Sourcecode Editer
+* Shrink the Sourcecode Editer  
 Cmd + minus
 
-* Enlarge the Sourcecode Editer
+* Enlarge the Sourcecode Editer  
 Cmd + Shift + plus
 
 * Show Snippets  
