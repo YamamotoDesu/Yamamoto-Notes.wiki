@@ -98,4 +98,21 @@ binding.playButton.setOnClickListener(
 
 <img width="492" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/WithPopUpTo.gif">
 
+# 3. Link the NavController to the ActionBar with NavigationUI.setupWithNavController.
 
+<img width="345" src="https://user-images.githubusercontent.com/47273077/155884388-c96eb1d2-5b08-4fa2-b664-6bf2c1ae37d4.png">
+
+```kotlin
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        @Suppress("UNUSED_VARIABLE")
+        val binding = DataBindingUtil.setContentView<ActivityMainBinding>(this, R.layout.activity_main)
+        val navController = this.findNavController(R.id.myNavHostFragment)
+        NavigationUI.setupActionBarWithNavController(this, navController)
+    }
+
+    override fun onSupportNavigateUp(): Boolean {
+        val navController = this.findNavController(R.id.myNavHostFragment)
+        return navController.navigateUp()
+    }
+```
