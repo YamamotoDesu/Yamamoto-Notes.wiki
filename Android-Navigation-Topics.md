@@ -25,3 +25,26 @@ dependencies {
 
 * ### Select Navigation as the resource type, and give it the file name of navigation. Make sure it has no qualifiers. 
 <img width="942" src="https://user-images.githubusercontent.com/47273077/155870109-781924af-f3f0-46b3-9478-546dbb0b8867.png">
+
+## 3. Set the Navigation Host Fragment in the Activity Layout
+activity_main layout
+* It needs to know which navigation graph resource to use, so add the app:navGraph attribute and have it point to the navigation graph resource - @navigation/navigation.
+* DefaultNavHost = true, which means that this navigation host will intercept the system back key
+```kotlin
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+                    android:name="androidx.navigation.fragment.NavHostFragment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:navGraph="@navigation/navigation"
+                    app:defaultNavHost="true"
+                    />
+        </LinearLayout>
+
+</layout>
+```
