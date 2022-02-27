@@ -127,4 +127,16 @@ MainActivity
 
 <img width="1053" src="https://user-images.githubusercontent.com/47273077/155885629-26a0a14a-de73-4c08-819f-8abbfa38766d.png">
 
+<img width="517" src="https://user-images.githubusercontent.com/47273077/155885733-73da6a65-56e0-443c-b164-3727282cff64.png">
 
+```kotlin
+    override fun onCreateOptionsMenu(menu: Menu, inflater: MenuInflater) {
+        super.onCreateOptionsMenu(menu, inflater)
+        inflater?.inflate(R.menu.overflow_menu, menu)
+    }
+
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        return NavigationUI.onNavDestinationSelected(item!!, view!!.findNavController())
+                || super.onOptionsItemSelected(item)
+    }
+```
