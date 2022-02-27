@@ -117,3 +117,14 @@ MainActivity
         return navController.navigateUp()
     }
 ```
+
+# 4. Menu 
+<img width="937" src="https://user-images.githubusercontent.com/47273077/155885051-8b0ef5de-d38b-4108-8c71-53272e2e921c.png">
+
+<img width="909" src="https://user-images.githubusercontent.com/47273077/155885177-d8c62115-5baa-4f70-a5e0-cd594bb70c5d.png">
+
+<img width="715" src="https://user-images.githubusercontent.com/47273077/155885527-8972f413-096c-49dc-9d50-0954c9f79f5f.png">
+
+<img width="1053" src="https://user-images.githubusercontent.com/47273077/155885629-26a0a14a-de73-4c08-819f-8abbfa38766d.png">
+
+
