@@ -1,4 +1,5 @@
-## 1. Adding the Navigation Components to the Project
+# 1. Set Navigation
+## Adding the Navigation Components to the Project
 Project build.gradle 
 ```gradle
 buildscript {
@@ -18,7 +19,7 @@ dependencies {
 }
 ```
 
-## 2. Adding the Navigation Graph to the Project
+## Adding the Navigation Graph to the Project
 * ### In the Project window, right-click on the res directory and select New > Android resource file. 
 <img width="999" src="https://user-images.githubusercontent.com/47273077/155869995-bcc934d8-3144-45e4-af93-2ff989a355bb.png">
 
@@ -26,7 +27,7 @@ dependencies {
 * ### Select Navigation as the resource type, and give it the file name of navigation. Make sure it has no qualifiers. 
 <img width="942" src="https://user-images.githubusercontent.com/47273077/155870109-781924af-f3f0-46b3-9478-546dbb0b8867.png">
 
-## 3. Set the Navigation Host Fragment in the Activity Layout
+## Set the Navigation Host Fragment in the Activity Layout
 activity_main layout
 * It needs to know which navigation graph resource to use, so add the app:navGraph attribute and have it point to the navigation graph resource - @navigation/navigation.
 * DefaultNavHost = true, which means that this navigation host will intercept the system back key
@@ -49,7 +50,7 @@ activity_main layout
 </layout>
 ```
 
-## 4. Adding the Title and Game Fragments to the Navigation Graph 
+## Adding the Title and Game Fragments to the Navigation Graph 
 * Within the navigation editor, click the add button. 
 <img width="807" alt="スクリーンショット_2022_02_27_15_04" src="https://user-images.githubusercontent.com/47273077/155870414-afb0b6c7-0cfc-4522-8f69-0285be3dbc8b.png">
 
