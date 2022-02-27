@@ -1,3 +1,3 @@
 # Android Studio
-* call override methods list
+* call override methods list  
 cmd + o
