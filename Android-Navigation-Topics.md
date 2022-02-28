@@ -194,5 +194,10 @@ view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGam
 ```
 
 ## Add Arguments using the navigation editor
-<img width="927" src="https://user-images.githubusercontent.com/47273077/155903752-3cd6857e-051c-4d22-9fd1-12995c158c54.png">
+<img width="718" src="https://user-images.githubusercontent.com/47273077/155906221-5fc7e038-24ab-4f52-9080-759a9b5c8f18.png">  
+
+```kotlin  
+view.findNavController().navigate(GameFragmentDirections.actionGameFragmentToGameWonFragment(numQuestions, questionIndex))
+
+```
 
