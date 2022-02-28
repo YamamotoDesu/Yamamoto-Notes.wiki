@@ -1,4 +1,5 @@
-# Android Emulator Wifi Connected with No Internet
+# Android
+## Android Emulator Wifi Connected with No Internet
 * Disabled WiFi on the laptop.
 * Switched off the emulator.
 * Did a cold boot on the emulator (AVD Manager -> on emulator actions -> Cold Boot Now).
@@ -9,6 +10,9 @@
 # How do you connect localhost in the Android emulator?
 * Use 10.0.2.2 to access your actual machine.
 
+-------
+
+# iOS
 ## find_spec_for_exe': can't find gem bundler
 ```
 ➜  ~ pod update
