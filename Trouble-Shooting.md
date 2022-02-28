@@ -27,3 +27,12 @@ sudo gem uninstall cocoapods
 
 sudo gem install -n /usr/local/bin cocoapods
 ```
+
+
+##  `download_file': undefined method `encode' for URI:Module (NoMethodError)
+https://stackoverflow.com/questions/65956569/pod-install-cdn-source-rb342in-download-file-async-undefined-method-encode
+
+Solution: 
+```
+ brew install ruby@2.7.1
+```
