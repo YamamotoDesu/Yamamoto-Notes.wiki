@@ -1,5 +1,5 @@
 # Android
-## Android Emulator Wifi Connected with No Internet
+## 1. Android Emulator Wifi Connected with No Internet
 * Disabled WiFi on the laptop.
 * Switched off the emulator.
 * Did a cold boot on the emulator (AVD Manager -> on emulator actions -> Cold Boot Now).
@@ -7,13 +7,13 @@
 * AndroidWifi but is connected to my laptop internet. WiFi symbol now look like this: WiFi symbol connected)
 * Enabled WiFi on my laptop and everything worked
 
-# How do you connect localhost in the Android emulator?
+# 2. How do you connect localhost in the Android emulator?
 * Use 10.0.2.2 to access your actual machine.
 
 -------
 
 # iOS
-## find_spec_for_exe': can't find gem bundler
+## 1. find_spec_for_exe': can't find gem bundler
 ```
 ➜  ~ pod update
 /Library/Ruby/Site/2.6.0/rubygems.rb:265:in `find_spec_for_exe': can't find gem cocoapods (>= 0.a) with executable pod (Gem::GemNotFoundException)
@@ -29,7 +29,7 @@ sudo gem install -n /usr/local/bin cocoapods
 ```
 
 
-##  `download_file': undefined method `encode' for URI:Module (NoMethodError)
+##  2. `download_file': undefined method `encode' for URI:Module (NoMethodError)
 https://stackoverflow.com/questions/65956569/pod-install-cdn-source-rb342in-download-file-async-undefined-method-encode
 
 Solution: 
