@@ -10,6 +10,16 @@ buildscript {
     }
 ```
 
+Project build.gradle(7.0) 
+```gradle
+buildscript {
+    ext {
+        ...
+        version_navigation = "2.4.0-alpha02"
+        ...
+    }
+```
+
 App build.gradle file
 ```gradle
 dependencies {
@@ -19,6 +29,14 @@ dependencies {
 }
 ```
 
+App build.gradle file(gradle 7.0)
+```gradle
+dependencies {
+    ...
+    implementation "androidx.navigation:navigation-fragment:$version_navigation"
+    implementation "androidx.navigation:navigation-ui:$version_navigation"
+}
+```
 ## Adding the Navigation Graph to the Project
 * ### In the Project window, right-click on the res directory and select New > Android resource file. 
 <img width="999" src="https://user-images.githubusercontent.com/47273077/155869995-bcc934d8-3144-45e4-af93-2ff989a355bb.png">
