@@ -34,5 +34,5 @@ https://stackoverflow.com/questions/65956569/pod-install-cdn-source-rb342in-down
 
 Solution: 
 ```
- brew install ruby@2.7.1
+ brew install ruby@2.7
 ```
