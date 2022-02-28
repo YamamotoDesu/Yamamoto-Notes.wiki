@@ -8,3 +8,18 @@
 
 # How do you connect localhost in the Android emulator?
 * Use 10.0.2.2 to access your actual machine.
+
+## find_spec_for_exe': can't find gem bundler
+```
+➜  ~ pod update
+/Library/Ruby/Site/2.6.0/rubygems.rb:265:in `find_spec_for_exe': can't find gem cocoapods (>= 0.a) with executable pod (Gem::GemNotFoundException)
+	from /Library/Ruby/Site/2.6.0/rubygems.rb:284:in `activate_bin_path'
+	from /usr/local/bin/pod:23:in `<main>'
+```
+
+Solution: 
+```
+sudo gem uninstall cocoapods
+
+sudo gem install -n /usr/local/bin cocoapods
+```
