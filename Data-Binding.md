@@ -73,3 +73,11 @@ MainActivity.kt
             binding.sampleTextView.text = "Hello, Binding!"
         }
 ```
+
+## Tips 
+You do not need to use "findViewById" as using "Kotlin Android Extension"
+```
+apply plugin: 'kotlin-android-extentions'
+```
+
+
