@@ -168,7 +168,7 @@ activity_main.xml
 </layout>
 ```
 
-activity_main.xml
+MainActivity.kt 
 ```kt
 class MainActivity : AppCompatActivity() {
 
