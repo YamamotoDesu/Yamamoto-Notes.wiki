@@ -131,7 +131,7 @@ MainActivity.kt
         }
 ```
 
-## 4. Pass data from view
+## 4. Pass data from view(2 Ways Binding)
 
 activity_main.xml
 ```xml
