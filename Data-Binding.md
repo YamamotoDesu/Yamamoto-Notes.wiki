@@ -83,6 +83,7 @@ apply plugin: 'kotlin-android-extentions'
 
 ## 3. <data> tag
 
+activity_main.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -119,6 +120,7 @@ apply plugin: 'kotlin-android-extentions'
 
 ```
 
+MainActivity.kt 
 ```kt 
         val binding: ActivityMainBinding = DataBindingUtil.setContentView(this, R.layout.activity_main)
         binding.sampleTextView.text = "Hello World"
