@@ -53,3 +53,21 @@ class MainActivity : AppCompatActivity() {
     }
 }
 ```
+
+## 2. Set Button
+```xml
+        <Button
+            android:id="@+id/sample_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Binding!" />
+```
+
+```kt
+        val binding: ActivityMainBinding = DataBindingUtil.setContentView(this, R.layout.activity_main)
+        binding.sampleTextView.text = "Hello World"
+
+        binding.sampleButton.setOnClickListener {
+            binding.sampleTextView.text = "Hello, Binding!"
+        }
+```
