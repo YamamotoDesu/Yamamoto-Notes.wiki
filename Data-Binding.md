@@ -81,7 +81,7 @@ apply plugin: 'kotlin-android-extentions'
 ```
 
 
-## 3. <data> tag
+## 3. data tag
 
 activity_main.xml
 ```xml
