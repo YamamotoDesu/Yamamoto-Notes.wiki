@@ -76,8 +76,10 @@ MainActivity.kt
 
 ## Tips 
 You do not need to use "findViewById" as using "Kotlin Android Extension"
-```
+```gradle
 apply plugin: 'kotlin-android-extentions'
 ```
+
+
 
 
