@@ -1,4 +1,4 @@
-## How to set up 
+## 1. How to set up 
 app/build.gradle
 ```gradle
 android {
