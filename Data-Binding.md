@@ -81,5 +81,53 @@ apply plugin: 'kotlin-android-extentions'
 ```
 
 
+## 3. <data> tag
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="counter"
+            type="int" />
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <TextView
+            android:id="@+id/sample_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{`Count:` + counter}" />
+
+        <Button
+            android:id="@+id/sample_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Binding!" />
+
+    </LinearLayout>
+
+</layout>
+
+```
+
+```kt 
+        val binding: ActivityMainBinding = DataBindingUtil.setContentView(this, R.layout.activity_main)
+        binding.sampleTextView.text = "Hello World"
+        binding.counter = 1
+
+        binding.sampleButton.setOnClickListener {
+            binding.counter += 1
+        }
+```
+
 
 
