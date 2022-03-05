@@ -79,4 +79,11 @@ https://appstoreconnect.apple.com/
 
 <img width="862" src="https://user-images.githubusercontent.com/47273077/156876996-d62ef588-dec4-4042-ab3b-ee4d67a5d598.png">
 
+<img width="752" src="https://user-images.githubusercontent.com/47273077/156877043-16fe0d04-d0db-4cc4-8199-4c7ce203b3c0.png">
+
+<img width="684" src="https://user-images.githubusercontent.com/47273077/156877151-997d22dc-7f00-49aa-9178-b37e4bfbaff1.png">
+
+<img width="805" src="https://user-images.githubusercontent.com/47273077/156877197-9fbf6d81-cc4a-426c-84b4-6b6e5d2d3155.png">
+
+
 
