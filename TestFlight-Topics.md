@@ -23,4 +23,5 @@ https://developer.apple.com/
 https://appstoreconnect.apple.com/
 <img width="829" src="https://user-images.githubusercontent.com/47273077/156873020-c15aa911-07bb-4afb-b265-4209769dc6a3.png">
 
+<img width="489" src="https://user-images.githubusercontent.com/47273077/156873176-d533bc17-e29e-400f-b528-9ffd4ec5612e.png">
 
