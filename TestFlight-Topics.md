@@ -19,9 +19,26 @@ https://developer.apple.com/
 
 <img width="878" src="https://user-images.githubusercontent.com/47273077/156872817-5f9fc473-9c7e-4ff6-8962-78e05782b9e0.png">
 
-## 2. Upload your app to App Store Connect 
+## 2. Register your app to App Store Connect 
 https://appstoreconnect.apple.com/
 <img width="829" src="https://user-images.githubusercontent.com/47273077/156873020-c15aa911-07bb-4afb-b265-4209769dc6a3.png">
 
 <img width="489" src="https://user-images.githubusercontent.com/47273077/156873176-d533bc17-e29e-400f-b528-9ffd4ec5612e.png">
+
+<img width="636" src="https://user-images.githubusercontent.com/47273077/156873398-ae260fb4-47c3-41e0-bf14-1648e8a4b45f.png">
+
+
+## 3. Upload your app to your TestFlight 
+<img width="825" src="https://user-images.githubusercontent.com/47273077/156873610-d3f8bdb8-cd1c-4164-aa1c-8ce3a34df64b.png">
+
+<img width="834" src="https://user-images.githubusercontent.com/47273077/156873732-fdf1bcf1-5915-4dee-87a9-2da95d336456.png">
+
+* Patch番号：バグ修正の時にインクリメントする番号です。  
+
+* Minor番号：後方互換性がある変更の時にインクリメントする番号です。  
+
+* Major番号：後方互換性がない変更の時にインクリメントする番号です。  
+
+→ Major 番号が 0 のものは、開発段階を示します。  
+
 
