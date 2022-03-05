@@ -1,4 +1,4 @@
-## How to Upload and Distribute Your App
+## [How to Upload and Distribute Your App](youtube.com/watch?v=DLvdZtTAJrE)
 ### Requirements
 * Apple ID
 * Apple Developer Account 
