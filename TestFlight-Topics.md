@@ -51,3 +51,5 @@ https://appstoreconnect.apple.com/
 
 <img width="788" src="https://user-images.githubusercontent.com/47273077/156874386-6b3efdb8-c4b6-4b2b-8970-42f6ea6e04f0.png">
 
+<img width="790" src="https://user-images.githubusercontent.com/47273077/156874443-c121bf1f-21c1-4107-b18e-b669a3f896be.png">
+
