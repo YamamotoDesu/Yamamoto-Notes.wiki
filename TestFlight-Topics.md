@@ -67,6 +67,7 @@ https://appstoreconnect.apple.com/
 
 <img width="715" src="https://user-images.githubusercontent.com/47273077/156876376-124150c3-042c-4668-9eec-04c5945617c6.png">
 
-<img width="777" src="https://user-images.githubusercontent.com/47273077/156876455-bea07355-0883-4430-a98e-352686823497.png">
+<img width="873" src="https://user-images.githubusercontent.com/47273077/156876576-62164a05-a7cf-4a70-a7e0-e803fb6e7a58.png">
+
 
 
