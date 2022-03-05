@@ -41,4 +41,5 @@ https://appstoreconnect.apple.com/
 
 → Major 番号が 0 のものは、開発段階を示します。  
 
+<img width="952" src="https://user-images.githubusercontent.com/47273077/156873922-dd218d85-da58-471a-b741-b8d35c281585.png">
 
