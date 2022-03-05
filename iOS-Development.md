@@ -20,4 +20,4 @@
 
 ## [Navigation Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Navigation-Topics) 
 
-## [TestFlight](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/TestFlight)
+## [TestFlight Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/TestFlight-Topics)
