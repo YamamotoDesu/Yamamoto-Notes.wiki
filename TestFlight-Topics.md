@@ -19,3 +19,8 @@ https://developer.apple.com/
 
 <img width="878" src="https://user-images.githubusercontent.com/47273077/156872817-5f9fc473-9c7e-4ff6-8962-78e05782b9e0.png">
 
+## 2. Upload your app to App Store Connect 
+https://appstoreconnect.apple.com/
+<img width="829" src="https://user-images.githubusercontent.com/47273077/156873020-c15aa911-07bb-4afb-b265-4209769dc6a3.png">
+
+
