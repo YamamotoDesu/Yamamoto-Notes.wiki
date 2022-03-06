@@ -14,17 +14,7 @@ To create detached pieces of code that you can pass around in your code, and fin
 -----
 
 # Reactive Programming
-The three building blocks of Rx code are observables, operators and schedulers.
-
-## 1. Observables  
-Observable<Element> provides the foundation of Rx code: the ability to asynchronously produce a sequence of events that can “carry” an immutable snapshot of generic data of type Element.  
-In the simplest words, it allows consumers to subscribe for events, or values, emitted by another object over time.  
-
-The Observable class allows one or more observers to react to any events in real time and update the app’s UI, or otherwise process and utilize new and incoming data.
-
-## 2. Operators 
-
-## 3. Schedulers
+The three building blocks of Rx code are observables, operators and schedulers. 
 
 * ## Combine
 Apple’s own framework for writing reactive asynchronous code with Swift, introduced in and available from iOS 13.
