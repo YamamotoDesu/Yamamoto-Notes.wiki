@@ -14,7 +14,6 @@ To create detached pieces of code that you can pass around in your code, and fin
 -----
 
 # Reactive Programming
-The three building blocks of Rx code are observables, operators and schedulers. 
 
 * ## Combine
 Apple’s own framework for writing reactive asynchronous code with Swift, introduced in and available from iOS 13.
