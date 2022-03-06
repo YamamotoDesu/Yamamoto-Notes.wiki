@@ -13,7 +13,7 @@ An event that “carries” the latest (or “next”) data value. This is the w
 ### 2. Completed Event  
  This event terminates the event sequence with success. It means the Observable completed its lifecycle successfully and won’t emit additional events.
 
-### 3. An error Event  
+### 3. Error Event  
 The Observable terminates with an error and will not emit additional events.
 
 ------
