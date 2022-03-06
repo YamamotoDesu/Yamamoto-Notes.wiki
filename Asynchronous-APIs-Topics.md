@@ -15,8 +15,8 @@ To create detached pieces of code that you can pass around in your code, and fin
 # Reactive Programming
 The three building blocks of Rx code are observables, operators and schedulers.
 
-## Combine
+* ## Combine
 Apple’s own framework for writing reactive asynchronous code with Swift, introduced in and available from iOS 13.
 
-## [RxSwift](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/RxSwift-Topics)
+* ## [RxSwift](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/RxSwift-Topics)
 RxSwift is a library for composing asynchronous and event-based code by using observable sequences and functional style operators, allowing for parameterized execution via schedulers.
