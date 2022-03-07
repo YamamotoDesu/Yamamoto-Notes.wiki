@@ -230,7 +230,7 @@ activity_main.xml
 
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157130854-a8b9b7eb-e5e2-447a-9e5a-b14e07c7817b.png">
 
-## Tips you can call function from view
+## Tips you can call a function from view
 
 activity_main.xml
 ```xml
