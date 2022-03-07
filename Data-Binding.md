@@ -187,7 +187,7 @@ class MainActivity : AppCompatActivity() {
 ## 5.Hide by data binding 
 activity_main.xml
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
@@ -230,5 +230,43 @@ activity_main.xml
 
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157130854-a8b9b7eb-e5e2-447a-9e5a-b14e07c7817b.png">
 
+## Tips you can call function from view
+
+activity_main.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <import type="com.codewithkyo.databinding.Converter"/>
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text='@{Converter.INSTANCE.echo("Hello")}' />
+
+    </LinearLayout>
+
+</layout>
+
+```
+
+Object 
+```kt
+object Converter {
+    fun echo(value: String): String {
+        return "$value $value"
+    }
+} 
+```
+<img width="475" src="https://user-images.githubusercontent.com/47273077/157132296-d86b1fa4-62d7-40c5-9317-d05bc58650d3.png">
 
 
