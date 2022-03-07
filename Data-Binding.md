@@ -184,6 +184,51 @@ class MainActivity : AppCompatActivity() {
 }
 ```
 
+## 5.Hide by data binding 
+activity_main.xml
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <variable
+            name="enableAlarm"
+            type="boolean" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <Switch
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="@={enableAlarm}"
+            android:padding="16dp"
+            android:text="アラーム" />
+
+        <TimePicker
+            android:id="@+id/time_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="@{enableAlarm ? View.VISIBLE : View.GONE}"
+            />
+
+    </LinearLayout>
+
+</layout>
+
+```
+<img width="475" src="https://user-images.githubusercontent.com/47273077/157130810-49b07bde-4217-46b0-852f-02fb55d96946.png">
+
+<img width="475" src="https://user-images.githubusercontent.com/47273077/157130854-a8b9b7eb-e5e2-447a-9e5a-b14e07c7817b.png">
 
 
 
