@@ -329,3 +329,96 @@ class MainActivity : AppCompatActivity() {
 
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157223925-9694335e-4007-4b07-a958-4860e99bf6d3.png">
 
+## Tips ListView Data Binding
+
+list_example.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="item"
+            type="com.codewithkyo.databinding.ListItem" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text='@{item.text}'
+            android:layout_weight="1"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{item.due.toString()}" />
+
+    </LinearLayout>
+
+</layout>
+```
+
+activity_main.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <ListView
+        android:id="@+id/list_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity" />
+
+</layout>
+```
+
+ListItem.kt
+```kt
+data class ListItem(val text: String, val due: Date)
+```
+
+MainActivity.kt
+```kt
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        val binding: ActivityMainBinding = DataBindingUtil.setContentView(this, R.layout.activity_main)
+
+        val adapter = MainListAdapter(this).apply {
+            add(ListItem("ゴミ出し", Date()))
+            add(ListItem("勉強する", Date()))
+            add(ListItem("寝る", Date()))
+        }
+        binding.listView.adapter = adapter
+    }
+}
+
+class MainListAdapter(context: Context): ArrayAdapter<ListItem>(context, 0) {
+    override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+        val binding: ListExampleBinding
+        if (convertView == null) {
+            binding = DataBindingUtil.inflate(LayoutInflater.from(context), R.layout.list_example, parent, false)
+            binding.root.tag = binding
+        } else {
+            binding = convertView.tag as ListExampleBinding
+        }
+
+        binding.item = getItem(position)
+        return binding.root
+    }
+}
+
+```
+<img width="475" src="https://user-images.githubusercontent.com/47273077/157228371-d76c19a8-99f1-4121-b7c6-72623630cb0f.png">
+
+
