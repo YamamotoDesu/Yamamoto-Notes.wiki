@@ -270,3 +270,45 @@ object Converter {
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157132296-d86b1fa4-62d7-40c5-9317-d05bc58650d3.png">
 
 
+## Tips Event Data Binding 
+
+activity_main.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="text"
+            type="String" />
+
+        <variable
+            name="onClick"
+            type="android.view.View.OnClickListener" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text='@{text}' />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="@{onClick}"
+            android:text="PUSH" />
+
+    </LinearLayout>
+
+</layout>
+
+``` 
+
+MainnA
