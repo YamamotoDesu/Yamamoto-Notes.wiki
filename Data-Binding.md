@@ -559,6 +559,40 @@ class MainFragment : Fragment() {
 
 ## 6. RecyclerView with Data Binding
 
+list_example.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="item"
+            type="com.codewithkyo.databinding.ListItem" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text='@{item.text}'
+            android:layout_weight="1"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{item.due.toString()}" />
+
+    </LinearLayout>
+
+</layout>
+```
+
 activity_main.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
