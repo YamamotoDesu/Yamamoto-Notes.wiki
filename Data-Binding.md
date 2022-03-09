@@ -422,3 +422,83 @@ class MainListAdapter(context: Context): ArrayAdapter<ListItem>(context, 0) {
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157228371-d76c19a8-99f1-4121-b7c6-72623630cb0f.png">
 
 
+## Tips Using Fragment with Data Binding
+
+activity_main.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <FrameLayout
+        android:id="@+id/list_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity" >
+
+        <fragment
+            android:id="@+id/fragment_main"
+            android:name="com.codewithkyo.databinding.MainFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </FrameLayout>
+
+</layout>
+```
+
+fragment_main.xml
+``xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas:android.com/tools">
+    
+    <data>
+        
+        <variable
+            name="kinoko"
+            type="int" />
+        
+        <variable
+            name="takenoko"
+            type="int" />
+        
+    </data>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:columnCount="2"
+        tools:context=".MainFragment" >
+
+        <TextView
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:gravity="center"
+            android:text="@{Integer.toString(kinoko)}"
+            android:textSize="42sp" />
+
+        <TextView
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:gravity="center"
+            android:text="@{Integer.toString(takenoko)}"
+            android:textSize="42sp"
+            />
+
+        <Button
+            android:id="@+id/button_kinoko"
+            android:layout_columnWeight="1"
+            android:text="きのこ" />
+
+        <Button
+            android:id="@+id/button_takenoko"
+            android:layout_columnWeight="1"
+            android:text="たけのこ" />
+
+    </GridLayout>
+
+</layout>
+```
+
+
