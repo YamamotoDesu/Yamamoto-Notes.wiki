@@ -654,4 +654,19 @@ class MainActivity : AppCompatActivity() {
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157554696-1622211b-22d0-4cab-94bd-86afe3b7b2ae.png">
 
 
+## Tips How to pass Data bing to other instance or thread safe processing
+
+```kt
+val inflater = LayoutInflater.from(context)
+val binding = ViewExampleBinding = DataBindingUtil.inflate(inflater, R.layout.list_repository, parent, false)
+val v: View = binding.root
+// Reaccess to the object again
+val reBind: ViewExampleBinding = DataBindingUtil.bind(v)
+
+```
+
+
+
+``` 
+
 
