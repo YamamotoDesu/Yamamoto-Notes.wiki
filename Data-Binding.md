@@ -667,6 +667,3 @@ val reBind: ViewExampleBinding = DataBindingUtil.bind(v)
 
 
 
-``` 
-
-
