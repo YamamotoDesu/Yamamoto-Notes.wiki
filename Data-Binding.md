@@ -557,5 +557,67 @@ class MainFragment : Fragment() {
 ```
 <img width="475" src="https://user-images.githubusercontent.com/47273077/157367527-8216e510-331d-4c01-9d6e-dc520f8f5ea7.png">
 
+6 RecyclerView with Data Binding
+
+activity_main.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity" />
+
+</layout>
+```
+
+MainActivity.kt
+```kt
+
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        val binding: ActivityMainBinding = DataBindingUtil.setContentView(this, R.layout.activity_main)
+
+        val adapter = ExampleAdapter(this)
+        adapter.items = listOf(
+            ListItem("ゴミ出し", Date()),
+            ListItem("寝る", Date()),
+            ListItem("お出かけ", Date())
+        )
+
+        binding.recyclerView.layoutManager = LinearLayoutManager(this)
+        binding.recyclerView.adapter = adapter
+    }
+
+    class ExampleAdapter(context: Context) : RecyclerView.Adapter<ExampleAdapter.Holder>() {
+        var items: List<ListItem> = emptyList()
+        private val inflater = LayoutInflater.from(context)
+
+        override fun getItemCount(): Int = items.size
+
+        override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): Holder {
+            val binding: ListExampleBinding = DataBindingUtil.inflate(inflater, R.layout.list_example, parent, false)
+
+            return Holder(binding)
+        }
+
+        override fun onBindViewHolder(holder: Holder, position: Int) {
+            holder.binding.item = items[position]
+            holder.binding.executePendingBindings()
+        }
+
+        class Holder(val binding: ListExampleBinding) : RecyclerView.ViewHolder(binding.root)
+    }
+}
+
+```
+<img width="475" src="https://user-images.githubusercontent.com/47273077/157554696-1622211b-22d0-4cab-94bd-86afe3b7b2ae.png">
+
 
 
