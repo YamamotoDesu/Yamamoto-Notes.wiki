@@ -98,6 +98,8 @@ Fragments also have lifecycle states that they go between. The lifecycle states 
 
 A deep dive into the fragment lifecycle could be a lesson in itself. Here, we’ll just cover the basics with the summary below:
 
+-----
+
 ## Important Fragment Callbacks to Implement
 ### `onCreate`: 
 Similar to the Activity’s onCreate callback. This is when the fragment is created. This will only get called once. 
@@ -134,16 +136,22 @@ Here you should:
 * Execute any code that requires an activity instance
 onStart: Called right before the fragment is visible to the user.
 
-onResume: When the activity resumes the fragment. This means the fragment is visible, has focus and is running.
+### `onResume`:
+When the activity resumes the fragment. This means the fragment is visible, has focus and is running.
 
-onStop: Called when the Activity’s onStop is called. The fragment no longer has focus.
+### `onStop`:
+Called when the Activity’s onStop is called. The fragment no longer has focus.
 
-onDestroyView: Unlike activities, fragment views are destroyed every time they go off screen. This is called after the view is no longer visible.
-
+### `onDestroyView`:
+Unlike activities, fragment views are destroyed every time they go off screen. 
+This is called after the view is no longer visible.
 Do not refer to views in this callback, since they are destroyed
-onDestroy: Called when the Activity’s onDestroy is called.
 
-onDetach: Called when the association between the fragment and the activity is destroyed.
+### `onDestroy`:
+Called when the Activity’s onDestroy is called.
+
+### `onDetach`: 
+Called when the association between the fragment and the activity is destroyed.
 
 Lifecycle Cheat sheets
 What you’ve seen up to this point are the Activity Lifecycle and the Fragment Lifecycle for a single Activity or Fragment. For more complicated apps, it becomes important to understand the interactions between Activity and Fragment life cycles and multiple activities. This is outside of the scope of this lesson, but there are a series of excellent blog posts and cheat sheets posted by Googler which are helpful references for this:
