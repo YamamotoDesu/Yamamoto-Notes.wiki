@@ -17,7 +17,7 @@ When the activity is fully off screen, it is considered in the background.
 -----
 
 ## Lifecycle States
-These are the same for both the Fragment Lifecycle and the Activity Lifecycle.
+These are the same for b****oth the Fragment Lifecycle and the Activity Lifecycle.
 
 ### `Initialized`: 
 This is the starting state whenever you make a new activity. This is a transient state -- it immediately goes to Created.
@@ -106,7 +106,7 @@ Similar to the Activity’s onCreate callback. This is when the fragment is crea
 
 Here you should:
 * Initialize anything essential for you fragment.
-* DO NOT inflate XML, do that in onCreateView, when the system is first drawing the fragment NOT reference the activity, it is still being created. Do this in onActivityCreated.
+* **DO NOT inflate XML**, do that in onCreateView, when the system is first drawing the fragment NOT reference the activity, it is still being created. Do this in onActivityCreated.
 
 ### `onCreateView`: 
 This is called between onCreate and onActivityCreated. when the system will draw the fragment for the first time when the fragment becomes visible again. 
