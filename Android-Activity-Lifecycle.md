@@ -98,23 +98,40 @@ Fragments also have lifecycle states that they go between. The lifecycle states 
 
 A deep dive into the fragment lifecycle could be a lesson in itself. Here, we’ll just cover the basics with the summary below:
 
-Important Fragment Callbacks to Implement
-onCreate: Similar to the Activity’s onCreate callback. This is when the fragment is created. This will only get called once. Here you should:
+## Important Fragment Callbacks to Implement
+### `onCreate`: 
+Similar to the Activity’s onCreate callback. This is when the fragment is created. This will only get called once. 
 
-Initialize anything essential for you fragment.
-DO NOT inflate XML, do that in onCreateView, when the system is first drawing the fragment NOT reference the activity, it is still being created. Do this in onActivityCreated.
-onCreateView: This is called between onCreate and onActivityCreated. when the system will draw the fragment for the first time when the fragment becomes visible again. You must return a view in this callback if your fragment has a UI. Here you should:
+Here you should:
+* Initialize anything essential for you fragment.
+* DO NOT inflate XML, do that in onCreateView, when the system is first drawing the fragment NOT reference the activity, it is still being created. Do this in onActivityCreated.
 
-Create your views by inflating your XML.
-onStop: Very similar to Activity’s onStop. This callback is called when the user leaves your fragment. Here you should:
+### `onCreateView`: 
+This is called between onCreate and onActivityCreated. when the system will draw the fragment for the first time when the fragment becomes visible again. 
+You must return a view in this callback if your fragment has a UI. 
 
-Save any permanent fragment state (this will be discussed in lesson 6)
-Other callbacks
-onAttach: When the fragment is first attached to the activity. This is only called once during the lifecycle of the fragment.
+Here you should:
+* Create your views by inflating your XML.
 
-onActivityCreated: Called when the activity onCreate method has returned and the activity has been initialized. If the fragment is added to an activity that's already created, this still gets called. It's purpose is to contain any code the requires the activity exists and it is called multiple times during the lifecycle of the fragment. Here you should:
+### `onStop`: 
+Very similar to Activity’s onStop. This callback is called when the user leaves your fragment. 
 
-Execute any code that requires an activity instance
+Here you should:
+* Save any permanent fragment state (this will be discussed in lesson 6)
+
+-----
+
+## Other callbacks
+### `onAttach`: 
+When the fragment is first attached to the activity. 
+This is only called once during the lifecycle of the fragment.
+
+### `onActivityCreated`: 
+Called when the activity onCreate method has returned and the activity has been initialized. If the fragment is added to an activity that's already created, this still gets called. 
+It's purpose is to contain any code the requires the activity exists and it is called multiple times during the lifecycle of the fragment. 
+
+Here you should:
+* Execute any code that requires an activity instance
 onStart: Called right before the fragment is visible to the user.
 
 onResume: When the activity resumes the fragment. This means the fragment is visible, has focus and is running.
