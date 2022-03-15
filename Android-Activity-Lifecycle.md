@@ -17,7 +17,7 @@ When the activity is fully off screen, it is considered in the background.
 -----
 
 ## Lifecycle States
-These are the same for b****oth the Fragment Lifecycle and the Activity Lifecycle.
+These are the same for both the Fragment Lifecycle and the Activity Lifecycle.
 
 ### `Initialized`: 
 This is the starting state whenever you make a new activity. This is a transient state -- it immediately goes to Created.
