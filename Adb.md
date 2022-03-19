@@ -53,4 +53,5 @@ adb help (list all commands)
 adb -s <deviceName> <command> (redirect command to specific device)
 adb –d <command> (directs command to only attached USB device)
 adb –e <command> (directs command to only attached emulator)
+adb shell am kill <package name>(terminating a process)
 ```
