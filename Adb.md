@@ -1,8 +1,9 @@
 ## How to set up Adb 
 
-<img width="889 src="https://user-images.githubusercontent.com/47273077/159111080-e66740d2-17ac-44c9-a8ee-4be9be2b4dc6.png">
+<img width="759" src="https://user-images.githubusercontent.com/47273077/159111123-89e35af4-b6d1-4079-a7ff-a5db6811371d.png">
 
-Adding a path variable is done using the terminal on Mac/Linux.
+
+### Adding a path variable is done using the terminal on Mac/Linux.  
 Ex.
 ```
 export PATH=$PATH:/Users/yamamotokyou/Library/Android/sdk/platform-tools
