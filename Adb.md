@@ -10,14 +10,28 @@ export PATH=$PATH:/Users/yamamotokyou/Library/Android/sdk/platform-tools
 ```
 
 * Open a Terminal  
-Create a .bash_profile file if you don’t have one already. 
-This is a configuration file for bash) - it’s executed when you start bash:  
+* Create a .bash_profile file if you don’t have one already. 
+* This is a configuration file for bash) - it’s executed when you start bash:  
+```
 touch ~/.bash_profile  
-Open up the ~/.bash_profile file in your preferred text editor:  
+```
+
+* Open up the ~/.bash_profile file in your preferred text editor:  
+```
 open ~/.bash_profile  
-Add the following to your .bash_profile file and save:  
+```
+
+* Add the following to your .bash_profile file and save:  
+```
 export PATH=<Path to platform-tools>:$PATH  
-Either restart your terminal, or enter:  
+```
+
+* Either restart your terminal, or enter:  
+```
 source ~/.bash_profile  
-Ensure you can run adb by typing:  
+```
+
+* Ensure you can run adb by typing:  
+```
 adb  
+```
