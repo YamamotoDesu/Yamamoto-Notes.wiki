@@ -164,3 +164,35 @@ class MainActivity : AppCompatActivity() {
 ```
 
 <img width="475" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/multipleChoiceModal.gif">
+
+
+## 5. setOnScrollListener
+```kt
+        var adapter = ArrayAdapter(
+            this,
+            android.R.layout.simple_list_item_1,
+            data
+        )
+
+
+        val list = findViewById<ListView>(R.id.list)
+        list.adapter = adapter
+
+        list.setOnScrollListener(
+            object : AbsListView.OnScrollListener {
+                override fun onScroll(av: AbsListView?, firstVisibleItem: Int, visibleItemCount: Int, totalItemCount: Int) {
+                    if (firstVisibleItem + visibleItemCount + 3 > totalItemCount) {
+                        adapter.add("新　胡椒")
+                        adapter.add("新　ターメリック")
+                        adapter.add("新　コリアンダー")
+                    }
+                }
+
+                override fun onScrollStateChanged(p0: AbsListView?, p1: Int) {
+
+                }
+            }
+        )
+```
+<img width="475"  src="https://user-images.githubusercontent.com/47273077/159243401-96554e1c-f7f9-4b6b-b688-5868e6064ee8.png">
+
