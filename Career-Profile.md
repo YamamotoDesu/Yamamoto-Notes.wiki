@@ -31,7 +31,7 @@ OpenID Connectを通して、会員情報を取得し、レポート画面(ポ�
 ウォーターフォール開発
 
 【Web開発】  2022年1月〜2022年3月  
-* `フレームワーク/ライブラリー: ` ruby on rails、bootstrap、Font Awesome、jQuery
+* `フレームワーク/ライブラリー/API: ` ruby on rails、bootstrap、Font Awesome、jQuery、Google Calendar API
 * `言語: ` ruby、JavaScript
 * `開発担当:` フロント  
 * `開発実績:` 新規開発  
@@ -46,6 +46,7 @@ OpenID Connectを通して、会員情報を取得し、レポート画面(ポ�
 * Github
 * AWS
 * Google Drive
+* Google Developer Console
 
 ## 内部結合テスト  
 ■　内部結合テスト設計書テンプレート作成  
