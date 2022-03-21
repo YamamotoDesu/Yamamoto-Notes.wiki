@@ -69,7 +69,7 @@ class MainActivity : AppCompatActivity() {
 
         val data = arrayOf("胡椒", "ターメリック", "コリアンダー", "生姜", "ニンニク", "サフラン")
 
-                var adapter = ArrayAdapter(
+        var adapter = ArrayAdapter(
             this,
             android.R.layout.simple_list_item_multiple_choice,
             data
@@ -86,3 +86,79 @@ class MainActivity : AppCompatActivity() {
 
 <img width="475" src="https://user-images.githubusercontent.com/47273077/159201547-6f101b93-978d-49ed-8484-f9a110ed153f.png">
 
+## 3. `choiceMode="multipleChoiceModal"`(simple_list_item_checked)
+
+activity_main.xml
+```xml
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:choiceMode="multipleChoiceModal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+```
+
+MainActivity.kt
+```
+class MainActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        val data = arrayOf("胡椒", "ターメリック", "コリアンダー", "生姜", "ニンニク", "サフラン")
+        var adapter = ArrayAdapter(
+            this,
+            android.R.layout.simple_list_item_checked,
+            data
+        )
+
+        val list = findViewById<ListView>(R.id.list)
+        list.adapter = adapter
+
+        list.setMultiChoiceModeListener(object : AbsListView.MultiChoiceModeListener {
+
+            // アクションモードを起動する時
+            override fun onCreateActionMode(p0: ActionMode?, p1: Menu?): Boolean {
+               return true
+            }
+
+            // アクションモードの準備時
+            override fun onPrepareActionMode(p0: ActionMode?, p1: Menu?): Boolean {
+               return true
+            }
+
+            //選択項目のチェック状態が変化した時
+            override fun onItemCheckedStateChanged(
+                p0: ActionMode?,
+                p1: Int,
+                p2: Long,
+                p3: Boolean
+            ) {
+
+            }
+
+            //項目をクリック
+            override fun onActionItemClicked(p0: ActionMode?, p1: MenuItem?): Boolean {
+                return true
+            }
+
+            override fun onDestroyActionMode(p0: ActionMode?) {
+                val msg = mutableListOf<CharSequence>()
+                list.forEach {
+                    val check = it as CheckedTextView
+                    if (check.isChecked) msg.add(check.text)
+                }
+                Toast.makeText(
+                    this@MainActivity,
+                    "選択したのは、${msg.joinToString()}",
+                    Toast.LENGTH_SHORT
+                ).show()
+            }
+        })
+}
+
+```
