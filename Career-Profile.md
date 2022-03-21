@@ -109,7 +109,7 @@ Javaバージョンアップ対応、Grailsバージョンアップ
 
 * `開発内容:`　　
 ```
-■　　UIリニューアル、ディープリンク(Adjust/Firebase)　　  
+■　　UIリニューアル、ディープリンク(Adjust/Firebase)　　、Firebase Crashlytics  
 ■　　複数タイマー　　  
 ■　　広告識別子　　  
 ■　　新規API追加　　  
