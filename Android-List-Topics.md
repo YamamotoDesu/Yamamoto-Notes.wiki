@@ -1,5 +1,6 @@
 ## List Basic
 
+### 1. Remove a List Data
 activity_main.xml
 ```xml
     <ListView
