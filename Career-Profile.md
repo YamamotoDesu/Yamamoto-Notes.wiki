@@ -60,7 +60,6 @@
 * Rocket Chat
 * Redline
 * Git Bucket
-* Docker 
 
 ### 👉 `2018年12月〜2021年12月（3年）` 
 ### 業界:流通(コンビニ、スーパー)
@@ -167,6 +166,7 @@ OpenID Connectを通して、会員情報を取得し、レポート画面(ポ�
 * Google Drive
 * Google Developer Console
 * visual studio 
+* Docker 
 
 ### ■ 内部結合テスト  
 * 内部結合テスト設計書テンプレート作成  
