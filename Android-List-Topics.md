@@ -196,3 +196,62 @@ class MainActivity : AppCompatActivity() {
 ```
 <img width="475"  src="https://user-images.githubusercontent.com/47273077/159243401-96554e1c-f7f9-4b6b-b688-5868e6064ee8.png">
 
+## 5. SearchView
+```xml
+    <!--検索ボックス追加-->
+    <SearchView
+        android:id="@+id/search"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:iconifiedByDefault="false"
+        android:queryHint="検索文字列を入力"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        >
+    </SearchView>
+
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/search"
+        />
+```
+
+```kt
+        var adapter = ArrayAdapter(
+            this,
+            android.R.layout.simple_list_item_1,
+            data
+        )
+
+        val list = findViewById<ListView>(R.id.list)
+        list.adapter = adapter
+
+        // フィルター機能を有効化
+        list.isTextFilterEnabled = true
+
+        // 検索ボックスに入力された時の処理を定義
+        val sv = findViewById<SearchView>(R.id.search)
+        sv.setOnQueryTextListener(
+            object : SearchView.OnQueryTextListener {
+                override fun onQueryTextSubmit(text: String?): Boolean {
+                    if (text.isNullOrBlank()) {
+                        list.clearTextFilter()
+                    } else {
+                        list.setFilterText(text)
+                    }
+                    return false
+                }
+
+                override fun onQueryTextChange(p0: String?): Boolean {
+                    return false
+                }
+            }
+        )
+```
+
