@@ -1,6 +1,6 @@
 ## List Basic
 
-### 1. Remove a List Data
+### 1. Remove a List Data(layout.simple_list_item_1)
 activity_main.xml
 ```xml
     <ListView
@@ -43,7 +43,7 @@ class MainActivity : AppCompatActivity() {
 <img width="475" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/removeListData.gif">
 
 
-## 2. `choiceMode="multipleChoice"`
+## 2. `choiceMode="multipleChoice"`(simple_list_item_multiple_choice)
 
 activity_main.xml
 ```xml
