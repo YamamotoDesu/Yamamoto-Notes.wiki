@@ -39,6 +39,6 @@ class MainActivity : AppCompatActivity() {
 
 ```
 
-<img width="475" src="https://user-images.githubusercontent.com/47273077/159201189-3b32cec1-b801-4d5e-80a8-3ca267d6a103.png">
+<img width="475" src="https://github.com/YamamotoDesu/Yamamoto-Notes/blob/main/removeListData.gif">
 
 
