@@ -1,5 +1,5 @@
 # --------  <  1年目 >  ---------
-
+<img width="153" src="https://cdn.vectorstock.com/i/1000x1000/47/61/web-developer-design-vector-6584761.webp">
 
 ### 2018年4月〜2018年6月（2ヶ月）  
 ## 社内研修
