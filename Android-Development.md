@@ -3,4 +3,5 @@
 ## [3. Data Binding Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Data-Binding)
 ## [4. Kotlin Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Kotlin-Topics)
 ## [5. Activity Life Cycle Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-Activity-Lifecycle)
-## [6. Adb](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Adb)
+## [6. Adb Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Adb)
+## [7. List Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-List-Topics)
