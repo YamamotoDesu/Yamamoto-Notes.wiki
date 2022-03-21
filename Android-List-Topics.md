@@ -103,7 +103,7 @@ activity_main.xml
 ```
 
 MainActivity.kt
-```
+```kt
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -162,3 +162,5 @@ class MainActivity : AppCompatActivity() {
 }
 
 ```
+
+<img width="475" src="https://user-images.githubusercontent.com/47273077/159201547-6f101b93-978d-49ed-8484-f9a110ed153f.png">
