@@ -47,6 +47,7 @@ OpenID Connectを通して、会員情報を取得し、レポート画面(ポ�
 * AWS
 * Google Drive
 * Google Developer Console
+* visual studio 
 
 ## 内部結合テスト  
 ■　内部結合テスト設計書テンプレート作成  
