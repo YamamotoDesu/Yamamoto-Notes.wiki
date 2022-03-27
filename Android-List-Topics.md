@@ -257,4 +257,81 @@ class MainActivity : AppCompatActivity() {
 
 <img width="475"  src="https://user-images.githubusercontent.com/47273077/159252053-fe452c3f-e8b7-46f8-b728-7b869b0042ef.png">
 
+## 6. Custom List
+activity_main/xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
 
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
+```
+
+list_item.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@+id/title"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/desc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+```
+
+MainActivity.kt
+
+```kt
+        val data = listOf(
+            mapOf("title" to "革命のエチュード", "tag" to "ピアノ", "desc" to "ピアノの詩人と言われたショパンの代表的なピアノです。"),
+            mapOf("title" to "G線上のアリア", "tag" to "バイオリン", "desc" to "バッハの作品。バイオリンのG線のみで演出できること..."),
+            mapOf("title" to "シャコンヌ", "tag" to "チェロ", "desc" to "バッハの作品。パルティータ第2番の終曲です。"),
+            mapOf("title" to "夜の女王のアリア", "tag" to "声楽", "desc" to "モーツァルト作品のオペラ「魔笛」の中のアリアです")
+        )
+
+        val list = findViewById<ListView>(R.id.list)
+        list.adapter = SimpleAdapter(
+            this,
+            data,
+            R.layout.list_item,
+            arrayOf("title", "tag", "desc"),
+            intArrayOf(R.id.title, R.id.tag, R.id.desc)
+        )
+```
+
+<img width="473" src="https://user-images.githubusercontent.com/47273077/160306444-6dbc4e36-c759-4aa6-aa6f-60222456022a.png">
+
+ 
