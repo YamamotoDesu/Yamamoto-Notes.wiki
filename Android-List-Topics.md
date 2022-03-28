@@ -334,7 +334,7 @@ MainActivity.kt
 
 <img width="473" src="https://user-images.githubusercontent.com/47273077/160306444-6dbc4e36-c759-4aa6-aa6f-60222456022a.png">
 
-7. Custom Adapter
+## 7. Custom Adapter
 
 ListItem.kt
 ```kt
