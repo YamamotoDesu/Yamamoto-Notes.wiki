@@ -380,6 +380,72 @@ class MyListAdapter (
 
 ```
 
+MainActivity.kt
 ```kt
+        val data = listOf(
+            ListItem( 1, "革命のエチュード",  "ピアノ",  "ピアノの詩人と言われたショパンの代表的なピアノです。"),
+            ListItem( 2, "G線上のアリア",  "バイオリン",  "バッハの作品。バイオリンのG線のみで演出できること..."),
+            ListItem( 3, "シャコンヌ",  "チェロ",  "バッハの作品。パルティータ第2番の終曲です。"),
+            ListItem( 4, "夜の女王のアリア",  "声楽",  "モーツァルト作品のオペラ「魔笛」の中のアリアです."),
+        )
+
+        val list = findViewById<ListView>(R.id.list)
+        list.adapter = MyListAdapter(this, data, R.layout.list_item)
 ```
+
+activity_main.xml
+```xml
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
+```
+
+list_item.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@+id/title"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/desc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+```
+
+<img width="473" src="https://user-images.githubusercontent.com/47273077/160307782-6c60b6e8-c288-4ea6-9fbc-8a37525a742a.png">
+
 
