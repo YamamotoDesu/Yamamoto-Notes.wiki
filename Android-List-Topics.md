@@ -257,7 +257,7 @@ class MainActivity : AppCompatActivity() {
 
 <img width="475"  src="https://user-images.githubusercontent.com/47273077/159252053-fe452c3f-e8b7-46f8-b728-7b869b0042ef.png">
 
-## 6. Custom List
+## 6. SimpleAdapter
 activity_main/xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -334,4 +334,52 @@ MainActivity.kt
 
 <img width="473" src="https://user-images.githubusercontent.com/47273077/160306444-6dbc4e36-c759-4aa6-aa6f-60222456022a.png">
 
- 
+7. Custom Adapter
+
+ListItem.kt
+```kt
+data class ListItem(
+    val id: Long,
+    val title: String,
+    val tag: String,
+    val desc: String
+)
+```
+
+MyListAdapter.kt
+```kt
+class MyListAdapter (
+    private val context: Context,
+    private val data: List<ListItem>,
+    private val resource: Int
+    )
+    : BaseAdapter() {
+
+    private val inflater = context.getSystemService(Context.LAYOUT_INFLATER_SERVICE) as LayoutInflater
+
+    override fun getCount(): Int {
+        return data.size
+    }
+
+    override fun getItem(position: Int): ListItem {
+        return data[position]
+    }
+
+    override fun getItemId(position: Int): Long {
+        return data[position].id
+    }
+
+    override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
+        val item = getItem(position)
+        val sview = convertView ?: inflater.inflate(resource, null)
+        sview.findViewById<TextView>(R.id.title).text = item.title
+        sview.findViewById<TextView>(R.id.tag).text = item.tag
+        sview.findViewById<TextView>(R.id.desc).text = item.desc
+        return sview
+    }
+
+```
+
+```kt
+```
+
