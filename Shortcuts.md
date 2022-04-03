@@ -32,6 +32,9 @@ ctl + option + cmd + return
 * Refactor Rename  
 ctl + cmd + e  
 
+* Run UT  
+cmd + u  
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
