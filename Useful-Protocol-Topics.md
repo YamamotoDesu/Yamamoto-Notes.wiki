@@ -1,4 +1,4 @@
-## SkeletonLoadable 
+## [SkeletonLoadable](https://github.com/jrasmusson/ios-professional-course/blob/main/Bankey/13-Affordances/README.md#create-a-skeletoncell) 
 ```swift 
 import UIKit
 
