@@ -23,7 +23,7 @@ Cmd + U
 * Multi-Cursor Edit  
 shift + control + left mouse click
 
-* Go to the definition
+* Go to the definition 
 ctl + Cmd + right click
 
 ## Simulator
