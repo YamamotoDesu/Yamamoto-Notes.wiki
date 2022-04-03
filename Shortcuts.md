@@ -29,6 +29,9 @@ ctl + Cmd + right click
 * Open an Assistant Editor  
 ctl + option + cmd + return  
 
+* Refactor Rename  
+ctl + cmd + e  
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
