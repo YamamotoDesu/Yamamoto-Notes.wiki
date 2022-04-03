@@ -29,6 +29,10 @@ ctl + Cmd + right click
 * Open an Assistant Editor  
 ctl + option + cmd + return  
 
+## Interface Builder  
+* check constraints  
+option + cursor over   
+
 ## Simulator
 * Change Dark/ Light Mode  
 shift + Cmd + A  
