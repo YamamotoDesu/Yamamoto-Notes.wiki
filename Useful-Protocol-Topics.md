@@ -1,12 +1,5 @@
 ## SkeletonLoadable 
 ```swift 
-//
-//  SkeletonLodable.swift
-//  Bankey
-//
-//  Created by 山本響 on 2022/04/03.
-//
-
 import UIKit
 
 /*
