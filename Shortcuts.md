@@ -26,3 +26,7 @@ shift + control + left mouse click
 ## Simulator
 * Change Dark/ Light Mode  
 shift + Cmd + A  
+
+## Playground
+* Run your code  
+shift + Cmd + enter  
