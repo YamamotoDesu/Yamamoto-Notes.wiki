@@ -7,4 +7,4 @@
 *  [App Icons](https://search.muz.li/)
 *  [Random Image](https://source.unsplash.com/random/500x500)
 *  [Material Design Guidelines](https://material.io/components?platform=ios)
-*  [Image Api](https://pixabay.com/ja/)
+*  [Image Api](https://pixabay.com/ja/service/about/api/)
