@@ -144,7 +144,7 @@
     <td class="428"></td>
     <td class="414"></td>
     <td class="390"></td>
-    <td class="375">iPhone 8</td>
+    <td class="375">iPhone 8 Plus</td>
     <td class="320"></td>
 </tr>
 
