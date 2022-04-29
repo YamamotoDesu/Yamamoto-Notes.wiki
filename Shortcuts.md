@@ -47,6 +47,10 @@ option + enter
 * go to the next hit on the search mode
 cmd + g
 
+* back to the next hit on the search mode
+cmd + shift + g
+
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
