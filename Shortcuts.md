@@ -35,6 +35,12 @@ ctl + cmd + e
 * Run UT  
 cmd + u  
 
+* Open the left opened file  
+cmd + shift + [
+
+* Open the right opened file  
+cmd + shift + ]
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
