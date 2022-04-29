@@ -44,6 +44,9 @@ cmd + shift + ]
 * open file with the different tab  
 option + enter
 
+* next hit on the search mode
+cmd + g
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
