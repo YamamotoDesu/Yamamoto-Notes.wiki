@@ -41,6 +41,9 @@ cmd + shift + [
 * Open the right opened file  
 cmd + shift + ]
 
+* open file with the different tab  
+option + enter
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
