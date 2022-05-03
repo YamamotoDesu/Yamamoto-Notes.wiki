@@ -5,5 +5,5 @@ cmd + o
 * extract to a resource  
 option + enter
 
-* format your code 
+* format your code  
 command + option + l
