@@ -7,3 +7,6 @@ option + enter
 
 * format your code  
 command + option + l
+
+* go to the definition  
+command + click  
