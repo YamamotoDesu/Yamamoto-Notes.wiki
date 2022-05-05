@@ -50,6 +50,9 @@ cmd + g
 * back to the next hit on the search mode
 cmd + shift + g
 
+* open a navigation tab which you want to open  
+cmd + number  
+
 
 ## Interface Builder  
 * check constraints  
