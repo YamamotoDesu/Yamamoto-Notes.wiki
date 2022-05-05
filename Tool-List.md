@@ -3,6 +3,7 @@
      Cmd + i 
   * Activate Autocomplete   
     Cmd + ;  
+* [fig](https://fig.io/)
 * [Oh My Zsh](https://ohmyz.sh/)
 * [Gifox](https://gifox.io/) 
 * Skitch
