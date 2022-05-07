@@ -1,0 +1,1 @@
+## [ 1 Minute guide to Useful Tips and Libraries in 2022](https://medium.com/canopas/android-development-best-practices-2022-203682a440f5)
