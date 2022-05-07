@@ -5,3 +5,4 @@
 ## [5. Activity Life Cycle Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-Activity-Lifecycle)
 ## [6. Adb Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Adb)
 ## [7. List Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-List-Topics)
+## [8. Development Tips Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-Development-Tips-Topics)
