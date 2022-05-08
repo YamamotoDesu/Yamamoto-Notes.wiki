@@ -38,3 +38,5 @@ class TitleFragment : Fragment() {
 </layout>
 
 ```
+
+## [What does LayoutInflator do?](https://stackoverflow.com/questions/3477422/what-does-layoutinflater-in-android-do)
