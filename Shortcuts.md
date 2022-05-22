@@ -58,6 +58,9 @@ cmd + number
 * check constraints  
 option + cursor over   
 
+* Resize to Fit  
+command + equal  
+
 ## Simulator
 * Change Dark/ Light Mode  
 shift + Cmd + A  
