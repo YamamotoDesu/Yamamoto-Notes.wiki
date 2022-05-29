@@ -6,3 +6,5 @@
 ## [6. Adb Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Adb)
 ## [7. List Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-List-Topics)
 ## [8. Development Tips Topics](https://github.com/YamamotoDesu/Yamamoto-Notes/wiki/Android-Development-Tips-Topics)
+## [9. Documenting Kotlin Code for Android Using KDoc and Dokka](https://www.raywenderlich.com/30067669-documenting-kotlin-code-for-android-using-kdoc-and-dokka#ratings-count-hook)
+
