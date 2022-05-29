@@ -3,6 +3,7 @@
      Cmd + i 
   * Activate Autocomplete   
     Cmd + ;  
+* Dropzon 4
 * [fig](https://fig.io/)
 * [Oh My Zsh](https://ohmyz.sh/)
 * [Gifox](https://gifox.io/) 
