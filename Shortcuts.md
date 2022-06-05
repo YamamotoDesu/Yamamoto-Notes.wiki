@@ -53,6 +53,9 @@ cmd + shift + g
 * open a navigation tab which you want to open  
 cmd + number  
 
+* option + command + forward-slash  
+Hotkey to document faster  
+
 
 ## Interface Builder  
 * check constraints  
