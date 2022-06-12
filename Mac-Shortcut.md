@@ -1,3 +1,3 @@
 
-### Maximize your window   
+### 1. Maximize your window   
 ctl + cmd + f
