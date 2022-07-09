@@ -50,3 +50,6 @@ struct BoolInteractor {
     }
 }
 ```
+
+<img width="510" alt="スクリーンショット 2022-07-09 12 07 37" src="https://user-images.githubusercontent.com/47273077/178089330-d911c103-a301-42f7-b953-f1b3acd8d77e.png">
+
