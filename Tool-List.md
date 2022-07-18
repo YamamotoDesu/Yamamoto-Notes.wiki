@@ -22,3 +22,4 @@
 * [Screen Pointer](https://apps.apple.com/jp/app/screenpointer/id1368204906?mt=12)
 * [Good notes](https://apps.apple.com/jp/app/goodnotes-5/id1444383602)
 * [draw.io](https://github.com/YamamotoDesu/drawio-desktop)
+* [Json Viewer](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh/related)
