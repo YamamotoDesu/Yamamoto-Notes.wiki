@@ -59,11 +59,11 @@ cmd + option + number
 * option + command + forward-slash  
 Hotkey to document faster  
 
-* command + option + [
-Move up a selected code 
+* command + option + [  
+Move up a selected code   
 
-* command + option + ]
-Move down a selected code 
+* command + option + ]  
+Move down a selected code   
 
 ## Interface Builder  
 * check constraints  
