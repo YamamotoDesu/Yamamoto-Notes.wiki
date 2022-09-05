@@ -1,4 +1,5 @@
 # [iPhone Device Resolution](https://www.ios-resolution.com/)
+https://developer.apple.com/library/archive/documentation/DeviceInformation/Reference/iOSDeviceCompatibility/Displays/Displays.html
 
 <table>
 <thead>
