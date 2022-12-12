@@ -65,6 +65,9 @@ Move up a selected code
 * command + option + ]  
 Move down a selected code   
 
+* Command-Right-Arrow
+Rotate the simulator
+
 ## Interface Builder  
 * check constraints  
 option + cursor over   
