@@ -23,3 +23,5 @@
 * [Good notes](https://apps.apple.com/jp/app/goodnotes-5/id1444383602)
 * [draw.io](https://github.com/YamamotoDesu/drawio-desktop)
 * [Json Viewer](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh/related)
+* [Charles](https://www.charlesproxy.com/)
+* [iExplorer](https://macroplant.com/iexplorer)
