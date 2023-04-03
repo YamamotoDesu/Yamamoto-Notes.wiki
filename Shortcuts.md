@@ -76,7 +76,7 @@ option + cursor over
 command + equal  
 
 * Generate Doc  
-command + option + /
+command + option + /  
 
 ## Simulator
 * Change Dark/ Light Mode  
