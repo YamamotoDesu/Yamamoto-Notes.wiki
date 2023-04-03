@@ -75,6 +75,9 @@ option + cursor over
 * Resize to Fit  
 command + equal  
 
+* Generate Doc
+command + option + /
+
 ## Simulator
 * Change Dark/ Light Mode  
 shift + Cmd + A  
