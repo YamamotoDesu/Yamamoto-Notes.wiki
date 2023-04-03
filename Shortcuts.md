@@ -75,7 +75,7 @@ option + cursor over
 * Resize to Fit  
 command + equal  
 
-* Generate Doc   
+* Generate Doc  
 command + option + /
 
 ## Simulator
