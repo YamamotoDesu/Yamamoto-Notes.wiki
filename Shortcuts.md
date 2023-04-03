@@ -65,8 +65,11 @@ Move up a selected code
 * command + option + ]  
 Move down a selected code   
 
-* Command-Right-Arrow
+* Command-Right-Arrow  
 Rotate the simulator
+
+* Generate Doc  
+command + option + / 
 
 ## Interface Builder  
 * check constraints  
@@ -74,9 +77,6 @@ option + cursor over
 
 * Resize to Fit  
 command + equal  
-
-* Generate Doc  
-command + option + /  
 
 ## Simulator
 * Change Dark/ Light Mode  
