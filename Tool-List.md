@@ -3,6 +3,8 @@
      Cmd + i 
   * Activate Autocomplete   
     Cmd + ;  
+* [Warp](https://app.warp.dev/referral/7QN3QR)
+  * https://www.warp.dev/privacy/policy
 * Dropzone 4
 * [fig](https://fig.io/)
 * [Oh My Zsh](https://ohmyz.sh/)
