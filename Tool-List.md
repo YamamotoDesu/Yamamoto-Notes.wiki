@@ -27,3 +27,10 @@
 * [draw.io](https://github.com/YamamotoDesu/drawio-desktop)
 * [Charles](https://www.charlesproxy.com/)
 * [iExplorer](https://macroplant.com/iexplorer)
+* VSCode
+  * Tokyo Night
+  * Android iOS Emulator
+  * Better Comments
+  * Todo Tree
+  * Flutter Color
+  * Material Theme
