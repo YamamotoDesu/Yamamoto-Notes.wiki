@@ -6,6 +6,7 @@
 * [Warp](https://app.warp.dev/referral/7QN3QR)
   * https://www.warp.dev/privacy/policy
 * [raycast](https://www.raycast.com/)
+  * https://medium.com/@ganeshrajugalla/xcode-scatter-confetti-when-build-is-successful-21d91910e6e7
 * Dropzone 4
 * [fig](https://fig.io/)
 * [Oh My Zsh](https://ohmyz.sh/)
