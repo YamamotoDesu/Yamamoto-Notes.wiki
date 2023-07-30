@@ -5,6 +5,7 @@
     Cmd + ;  
 * [Warp](https://app.warp.dev/referral/7QN3QR)
   * https://www.warp.dev/privacy/policy
+* [raycast](https://www.raycast.com/)
 * Dropzone 4
 * [fig](https://fig.io/)
 * [Oh My Zsh](https://ohmyz.sh/)
