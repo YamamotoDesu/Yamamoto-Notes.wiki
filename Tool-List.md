@@ -36,3 +36,6 @@
   * Todo Tree
   * Flutter Color
   * Material Theme
+
+* [gitmoji](https://gitmoji.dev/)
+* [LGTM](https://lgtmoon.herokuapp.com/)
