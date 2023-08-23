@@ -1,4 +1,5 @@
-# 学習した内容と利用したコンテンツの洗い出し
+
+> ①学習した内容と利用したコンテンツの洗い出し(箇条書きレベルでOK)
 ## Flutterアプリ開発における学習項目
 ###  基本
 - Dart: 基礎と文法を学ぶ
@@ -18,14 +19,16 @@
 - ネットワーク(retrofit、dio)
 - ログ(logger)
 - Lint(flutter_lint)
-- [デザインパターン](https://github.com/IliaKhuzhakhmetov/DesignPatterns-Dart)
+- デザインパターン
+- 画像レンダリング(flutter_svg、cached_network_image)
+- CI・CD(bitrise、dependabotなど)
 
 ### その他
 - アニメーション
 - セキュリティ
 - Platform channels
 - ローカルDB
-- Utilites/ツール/ライブラリー
+- Utilites/ツール/ライブラリー(fvm、copilotなど)
 
 ## 利用したコンテンツ
 - Google公式サイト
@@ -37,14 +40,14 @@
 - Riverpod公式サイト
 など
 
-# 理想的な学習順と優先度を整理
+> ②理想的な学習順と優先度を整理
 1. Flutterの環境構築
 2. Flutter公式ドキュメントのチュートリアル
 3. バンクアップのソースコードを読む
 4. YouTubeチュートリアル
 5. Githubのサンプルプロジェクト
 
-# 難易度を設定しロードマップとして定義
+> ③難易度を設定しロードマップとして定義
 **Beginner**
 - Dart: ★★☆☆☆
 - UI: ★★★☆☆
@@ -63,10 +66,12 @@
 - Firebase: ★★☆☆☆
 - プロジェクトセットアップ: ★★★★☆
 - エラーハンドリング: ★★★☆☆
+- 認証
 
 **Senior/Advanced**
 - CI・CD: ★★★☆☆
 - アーキテクチャ: ★★★★☆
 - デザインパターン: ★★★★☆
 - セキュリティ: ★★★★☆
-- パフォーマンス: ★★★★☆ - Flutter Backend: ★★★★☆
+- パフォーマンス: ★★★★☆
+- Flutter Backend: ★★★★☆
