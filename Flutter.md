@@ -18,7 +18,7 @@
 - ネットワーク(retrofit、dio)
 - ログ(logger)
 - Lint(flutter_lint)
-- デザインパターン
+- [デザインパターン](https://github.com/IliaKhuzhakhmetov/DesignPatterns-Dart)
 
 ### その他
 - アニメーション
